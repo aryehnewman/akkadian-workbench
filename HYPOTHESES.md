@@ -76,13 +76,13 @@ unevenly across the test set.
 Jaccard on the top 300 candidates), copy its translation.
 
 **Result** (test split, 2,870 lines; valid split in `results/h03_akkadian_valid_leakage.json` behaves identically):
-- **16.4 %** of test lines occur verbatim in training; another 3.7 % have Jaccard ≥ 0.8; **51.0 %** have no training line
-  with Jaccard ≥ 0.5. 11.5 % of test lines carry an English reference identical to a training line's.
+- **16.4 %** of test lines occur verbatim in training; another 3.7 % have Jaccard ≥ 0.8; **51.4 %** have no training line
+  with Jaccard ≥ 0.5. 11.3 % of test lines carry an English reference identical to a training line's.
 - Median test line is **5 tokens**; 1,138 of 2,870 (40 %) are ≤ 3 tokens (`IGI {1}-` "Witness", `a-na` "to").
-- copy-nearest-neighbour: **BLEU 42.6 / chrF 52.4** on the full test set; 89.1 on the duplicated fifth, 65.5 on the
+- copy-nearest-neighbour: **BLEU 42.5 / chrF 52.3** on the full test set; 89.1 on the duplicated fifth, 65.6 on the
   partial-overlap third, 20.7 on the novel half.
 - the published NMT output (from the repository's own fairseq log, H4): **BLEU 38.5 / chrF 50.1** overall; 71.3 on the
-  duplicated fifth, 54.4 on the partial third, **22.7 / 36.7 on the novel half**.
+  duplicated fifth, 54.6 on the partial third, **22.7 / 36.6 on the novel half**.
 
 **Verdict: SUPPORTED.** A copy baseline beats the published model on its own test set, and the model's advantage over
 copying is confined to the novel half, where it is 2 BLEU / 4 chrF.
@@ -122,12 +122,12 @@ Part B: 25 UrIIICompSents test sentences (8–40 tokens, undamaged, seed 5) tran
 (`results/h05_model_sux_sentences.txt`) and scored with the dataset's own cleaned-English conventions.
 
 **Result.**
-- copy-nearest-neighbour on UrIIICompSents test: **BLEU 20.7 / chrF 44.4** (published supervised 33.45, best 44.14 —
-  metric variant not stated in the paper); on allCompSents test 39.1 / 50.8 (published AllComp 42.23).
+- copy-nearest-neighbour on UrIIICompSents test: **BLEU 21.0 / chrF 44.4** (published supervised 33.45, best 44.14 —
+  metric variant not stated in the paper); on allCompSents test 39.0 / 50.4 (published AllComp 42.23).
 - Benchmark hygiene: **15.7 %** of UrIIICompSents *test* references and **22.6 %** of UrIIILineByLine test references are
   empty or `xxx`; the `evaluate` set (812 sentences) has none, which suggests it is what the paper scored. The prediction
   CSVs in the repository's `Results/` folder give corpus BLEU 21–85 on `evaluate` and could not be matched to the table.
-- 25-sentence blind sample: copy **20.0 / 41.6**, model **47.2 / 68.5**; on the 22 sentences with a real reference,
+- 25-sentence blind sample: copy **20.0 / 41.7**, model **47.2 / 68.5**; on the 22 sentences with a real reference,
   copy 20.1 / 42.9, model **54.4 / 71.6**. Per-sentence output is in the script's print-out; the misses are a line with
   an unidentified commodity (*gir*), a damaged line, and sentences whose reference itself is empty.
 

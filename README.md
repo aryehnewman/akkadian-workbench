@@ -10,7 +10,7 @@ published neural systems add, and what a general language model reads blind.
    numerals and masking names, to a line in the 2.6 % of texts CDLI has translated; 47.9 % are identical outright;
    29.3 % of untranslated texts are covered line for line (H1).
 2. **The published Akkadian NMT benchmark (Gutherz et al. 2023, PNAS Nexus) is beaten by copying the nearest training
-   line.** Copy-NN 42.6 BLEU vs the model's 38.5 on the identical test set and metric; 16 % of test lines occur verbatim
+   line.** Copy-NN 42.5 BLEU vs the model's 38.5 on the identical test set and metric; 16 % of test lines occur verbatim
    in training; on the novel half of the test set the model leads copying by only 2 BLEU (H3).
 3. **The paper's 13.96-BLEU margin over its own translation-memory baseline comes from scoring the two systems with
    different metrics.** Both published numbers (37.47, 23.51) are reproduced exactly from the repository's files; under

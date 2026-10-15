@@ -48,12 +48,12 @@ def main():
         else:
             q = set(s.split())
             cand = Counter()
-            for w in q:
+            for w in sorted(q):
                 for j in index.get(w, ()):
                     cand[j] += 1
             if cand:
-                top = [j for j, _ in cand.most_common(300)]
-                j = max(top, key=lambda j: jaccard(q, tr_sets[j]))
+                top = [j for j, _ in sorted(cand.items(), key=lambda x: (-x[1], x[0]))[:300]]   # deterministic ties
+                j = max(top, key=lambda j: (jaccard(q, tr_sets[j]), -j))
                 sim = jaccard(q, tr_sets[j])
             else:
                 j, sim = -1, 0.0
