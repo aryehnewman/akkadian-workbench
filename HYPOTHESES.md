@@ -136,10 +136,73 @@ system output available on the same sentences, pretraining exposure to CDLI tran
 
 ---
 
+## H6 — The translated 2.6 % can be turned into templates that translate the rest correctly
+
+**Claim.** A translated line is a fill-in template: put back the numbers (and, for the same shape, the names) and it
+translates its untranslated twins. If the templates are right, re-translating the *translated* texts from templates
+learned on *other* translated texts reproduces CDLI's own translations.
+
+**Test.** `cw/numerals.py` (ATF numerals → the integers/fractions CDLI writes; 13 conventions checked against CDLI
+lines), `cw/names.py` (CDLI-style name rendering + a simplifier for matching), `cw/namecls.py` (is a rare token a name
+or a word? alignment evidence first, then a char-n-gram naive Bayes, 5-fold accuracy 77 % on 4,898 labelled tokens
+— the labels themselves are ~10 % noisy), `cw/tm.py` (template memory: L0 verbatim, L1 numbers substituted, L2 numbers
+and names substituted; sub-line chunk templates mined from multi-item lines whose English splits into the same number
+of numbered chunks). `scripts/h06_lookup_translate.py validate`: 5-fold by text — templates, name dictionary and
+classifier built from 4/5 of the 1,917 translated texts, applied to the other fifth, compared with CDLI's translation
+(exact after stripping case, punctuation and diacritics; chrF).
+
+**Result** (21,176 held-out lines):
+
+| level | share of lines | exact | chrF |
+|---|---|---|---|
+| L0 verbatim copy | 45.3 % | 68.5 % | 80.3 |
+| L1 numbers substituted | 7.8 % | 36.4 % | 68.0 |
+| L2 numbers + names substituted | 11.9 % | 34.0 % | 58.2 |
+| no whole-line template | 35.1 % | — | — |
+
+L0's 68.5 % is the ceiling set by translator variation ("received;" / "did receive;" / "receive;"), so L1 at 36 %
+exact / 68 chrF is template fidelity, not error; the mismatches printed by the script are overwhelmingly wording
+("its silver equivalent" vs "its silver", "supervisor" vs "foreman"). L2 is worse where the name rendering differs
+("Nūr-Adda" vs "Nur-Iškur") and where a rare word was masked as a name. Support ≥ 3 raises L2 exact from 19 % to 39 %.
+
+**Verdict: SUPPORTED for L0/L1, PARTLY for L2.** The first version masked every rare token (H1's definition) and got L2
+exact 22 % / chrF 44; restricting masking to tokens classified as names brought it to 34 % / 58 at the cost of coverage.
+
+---
+
+## H7 — The residue can be read compositionally, and the whole backlog gets a tiered draft
+
+**Claim.** Lines with no whole-line twin are concatenations of short formulae that *do* have twins (or a glossary
+entry), so a shortest-path segmentation over memory keys, a hand-written glossary and name/numeral rendering produces
+a usable draft; and the two layers together give every untranslated line a translation with a provenance tier.
+
+**Test.** `cw/compose.py` + `data/glossary/*.tsv` (1,550 entries written by the model: 1,200 words, 230 spans with
+{N}/{P} slots, 110 tokens forced to be names, 220 marked uncertain); `scripts/h07_translate_residue.py`.
+
+**Result.**
+- Held-out validation of the composed layer (the 7,429 lines of H6 with no whole-line template): chrF 41.6; numbers
+  all reproduced in 93.9 % of lines; numbers reproduced AND ≥ 50 % of the reference's content words present in 53.0 %;
+  33 % of these held-out lines still contain a token outside memory and glossary (the translated texts include royal
+  and literary lines the administrative glossary does not cover).
+- Full corpus (`results/ur3_draft_translations.tsv.gz`, 1,033,936 rows): L0 37.4 %, L1 8.5 %, L2 15.4 %, composed
+  38.6 %, untranslatable 34 lines. Composed lines with a token left in transliteration: 18.4 %. Confidence tiers:
+  **A 41.5 %** (verbatim, or template with support ≥ 3 and agreement ≥ 0.5), **B 50.5 %**, **C 8.1 %** (contains an
+  uncertain gloss or an unknown token).
+- `results/h07_check_sample.tsv`: 400 rows (100 A / 150 B / 150 C) with empty `checker_verdict` / `checker_note`
+  columns for a human check; the span-kind string says where each piece came from.
+
+**Verdict: SUPPORTED as a draft, UNPROVEN as a translation.** The numbers are reliable (94 %), the formulae are
+reliable where the memory has them, the glossary is the model's own and is flagged where unsure; nobody has checked
+the output against the tablets, and the tier-C lines say so themselves.
+
+---
+
 ## Open / next
 
 - H6: n-gram fragment restoration on Akkadian (Fetaya et al. 2020 comparison) — not started.
-- H7: generate full-corpus translations for the Ur III residue (the 23 % not covered by lookup) template by template,
-  with a human-checkable sample per template — the practical payoff of H1.
+- Human check of `results/h07_check_sample.tsv` (an Assyriologist, or the CDLI translations as they grow); the verdict
+  column feeds back into the glossary and the tier thresholds.
+- Year names: the ~14 k residue lines beginning `mu` are formulae from a closed list of ~150 Ur III year names; a
+  canonical table (CDLI year-name list) would move most of them from tier B/C to A.
 - H2/H5 without the pretraining caveat would need texts published after the model's cutoff (new CDLI additions,
   as for the Etruscan watch task).

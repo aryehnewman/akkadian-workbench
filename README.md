@@ -22,6 +22,12 @@ published neural systems add, and what a general language model reads blind.
    the CDLI Sumerian benchmark's `test` references and 22.6 % of its line-by-line `test` references are empty or `xxx`
    (H2, H5).
 
+6. **Every untranslated line of the Ur III corpus now has a draft translation with a provenance tier**
+   (`results/ur3_draft_translations.tsv.gz`, 1,033,936 rows): 37 % verbatim copies of CDLI translations, 24 % CDLI
+   templates with numbers/names re-instantiated, 39 % composed from memory chunks and a 1,550-entry glossary; tier A
+   41.5 %, B 50.5 %, C 8.1 %. Validated by 5-fold leave-texts-out against CDLI's own translations (H6, H7) and
+   accompanied by a 400-row check sample for a human.
+
 ## Caveats that apply throughout
 
 - "Blind" = the model translated from transliteration with no lookup, no examples, and before seeing the references.
@@ -41,6 +47,11 @@ scripts/h02_translate_eval.py                H2  40+40 blind lines vs copy basel
 scripts/h03_akkadian_test_leakage.py         H3  Akkademia test-set overlap, copy-NN and published NMT by subset
 scripts/h04_published_metric_audit.py        H4  reproduces 37.47 and 23.51, rescored on one metric
 scripts/h05_sumerian_cdli_benchmark.py       H5  CDLI Sumerian splits: overlap, copy-NN, 25 blind sentences
+scripts/h06_lookup_translate.py              H6  template memory: validate (5-fold by text) / apply
+scripts/h07_translate_residue.py             H7  full-corpus draft with tiers + check sample
+cw/numerals.py cw/names.py cw/namecls.py     numeral conversion, CDLI-style name rendering, name/word classifier
+cw/tm.py cw/compose.py                       template memory (L0/L1/L2 + mined chunks), compositional translator
+data/glossary/                               the model's hand-written Sumerian glossary (words, spans, flags)
 results/         JSON outputs, the sampled source lines, the model's blind translations, the published NMT test output
 data/akkadian/   Akkademia parallel corpus (train/valid/test .tr/.en), published fairseq log and TM output (MIT)
 data/sumerian/cdli_nmt_splits/   CDLI Sumerian-English NMT splits (MIT) + the published results table
@@ -62,7 +73,8 @@ HYPOTHESES.md    the log: claim, prediction, test, numbers, verdict for H1-H5
 ## Run
 
 ```
-sh run_all.sh           # H1, H3, H4, H5 and the H2 scoring (~2 min; H1 needs the Ur III clone)
+sh run_all.sh           # H1-H5 (~2 min) then H6 validation and the H7 full-corpus draft (~5 min); H1/H6/H7 need the Ur III clone
+                        # (the H6/H7 scripts read cache/ur3_lines.tsv.gz, built by scripts/build_cache.py from the clone)
 ```
 
 `h02_translate_eval.py prepare` and `repair` re-draw samples and must NOT be re-run if you want to keep the blind
