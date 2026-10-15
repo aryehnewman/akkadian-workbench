@@ -1,0 +1,21 @@
+{
+ "n_test_lines": 2870,
+ "published_log_line": "Generate test with beam=5: BLEU4 = 37.47, 59.7/43.3/36.4/32.1 (BP=0.899, ratio=0.904, syslen=56569, reflen=62609)",
+ "nmt_corpus_bleu_spm": 37.472842763352915,
+ "nmt_precisions": [
+  59.73059449521823,
+  43.31551797985065,
+  36.362388738579774,
+  32.1259679917398
+ ],
+ "nmt_syslen": 56569,
+ "nmt_reflen": 62609,
+ "tm_mean_sentence_bleu_spm": 23.510780444994978,
+ "nmt_mean_sentence_bleu_spm": 27.002189572528735,
+ "tm_corpus_bleu_spm": 42.606659336880384,
+ "nmt_bleu_13a": 38.47198389612648,
+ "nmt_chrf": 50.104491206301354,
+ "tm_bleu_13a": 42.65461365555289,
+ "tm_chrf": 54.92865427524157,
+ "log_refs_identical_to_raw": 2854
+}

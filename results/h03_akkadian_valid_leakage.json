@@ -1,0 +1,19 @@
+{
+ "split": "valid",
+ "n": 2812,
+ "nn_similarity": {
+  "far": 1405,
+  "exact": 444,
+  "near": 104,
+  "partial": 859
+ },
+ "copy_nn_bleu": 43.603458028261564,
+ "copy_nn_chrf": 53.15324468834077,
+ "copy_nn_bleu_exact+near (>=0.8)": 90.34342646901618,
+ "copy_nn_chrf_exact+near (>=0.8)": 93.48418732832054,
+ "copy_nn_bleu_partial (0.5-0.8)": 63.754300818469005,
+ "copy_nn_chrf_partial (0.5-0.8)": 70.88825813245984,
+ "copy_nn_bleu_far (<0.5)": 21.77232400646876,
+ "copy_nn_chrf_far (<0.5)": 33.730194388610364,
+ "identical_translation": 315
+}

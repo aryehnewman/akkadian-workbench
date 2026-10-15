@@ -1,0 +1,527 @@
+{
+ "akkadian": [
+  {
+   "id": 16,
+   "src": "{KUR}-nam-ri {KUR}-E₂-sa-an-gi-bu-ti {KUR}-E₂-ha-am-ban {KUR}-su-mur-zu {KUR}-E₂-bar-ru-a {KUR}-E₂-zu-al-za-aš₂ {KUR}-E₂-ma-at-ti {URU}-niq-qu ša {KUR}-tup-li-ia-aš₂ {KUR}-E₂-tar-an-za-a-a {KUR}-pa-ar-su-a {KUR}-E₂-za-at-ti {KUR}-E₂-ab-da-da-ni {KUR}-E₂-kap-si {KUR}-E₂-sa-an-gi {KUR}-E₂-ur-zak-ki {URU}-E₂-{d}-15 {URU}-zak-ru-ti ša {KUR}-ma-da-a-a KAL.MEŠ a-na mi-ṣir KUR aš-šur {KI} u₂-ter-ra ",
+   "ref": "I annexed to Assyria the lands Namri, Bīt-Sangibūti, Bīt-Ḫamban, Sumurzu, Bīt-Barrūa, Bīt-Zualzaš, (and) (35) Bīt-Matti, the city Niqqu of the land Tupliaš, the lands Bīt-Taranzāya, Parsua, Bīt-Zatti, Bīt-Abdadāni, Bīt-Kapsi, Bīt-Sangi, (and) Bīt-Urzakki, (and) the cities Bīt-Ištar (and) Zakruti, (cities) of the mighty Medes. ",
+   "baseline": "I annexed to Assyria the lands Namri, Bīt-Sangibūti, Bīt-Ḫamban, Sumurzu, Bīt-Barrūa, Bīt-Zualzaš, (and) Bīt-Matti, the city Niqqu of the land Tupliaš, the lands Bīt-Taranzāya, Parsua, Bīt-Zatti, Bīt-Abdadāni, Bīt-Kapsi, Bīt-Sangi, (and) Bīt-Urzakki, (and) the cities Bīt-Ištar (and) Zakruti, which (belong to) the mighty Medes. "
+  },
+  {
+   "id": 41,
+   "src": "3 ki-u₂-ri URUDU dan-nu-ti ša 50-A.A i-na min₃-da-at A.MEŠ lib₃-ba-šu₂-nu ṣab-tu a-di kan-ni-šu-nu dan-nu-ti URUDU ",
+   "ref": "3 heavy copper basins that can hold fifty measures of water in them, together with their heavy copper stands;",
+   "baseline": "1 large copper ḫarû-vessel that can hold eighty measures of water in it, together with its large copper stand, which the kings of the land Urarṭu used to fill with libation wine for making offerings before the god Ḫaldi;"
+  },
+  {
+   "id": 83,
+   "src": "i-na šal-ši ger-ri-ia a-na {KUR}-ha-at-ti lu al-lik {m}-lu-li-i LUGAL {URU}-ṣi-du-un-ni pul-hi me-lam-me be-lu-ti-ia is-hu-pu-šu-ma a-na ru-uq-qi₂ MURUB₄ tam-tim in-na-bit-ma KUR-šu₂ e-mid {URU}-ṣi-du-un-nu GAL-u₂ {URU}-ṣi-du-un-nu ṣe-eh-ru {URU}-E₂-zi-it-ti {URU}-ṣa-ri-ip-tu₂ {URU}-ma-hal-li-ba {URU}-u₂-šu-u₂ {URU}-ak-zi-bi {URU}-ak-ku-u₂ URU.MEŠ-šu₂ dan-nu-ti E₂ BAD₃.MEŠ-ni a-šar ri-i-ti u₃ maš-qi₂-ti E₂ tuk-la-te-šu ra-šub-bat {GIŠ}-TUKUL {d}-aš-šur EN-ia is-hu-pu-šu-nu-ti-ma ik-nu-šu še-pu-u₂-a ",
+   "ref": "On my third campaign, I marched to the land Ḫatti. Fear of my lordly brilliance (iii 1) overwhelmed Lulî, the king of the city Sidon, and he fled afar into the midst of the sea and disappeared. The awesome terror of the weapon of the god Aššur, my lord, overwhelmed the cities Great Sidon, Lesser Sidon, (iii 5) Bīt-Zitti, Ṣarepta, Maḫalliba, Ušû, Akzibu, (and) Acco, his fortified cities (and) fortresses, an area of pasture(s) and water-place(s), (iii 10) resources upon which he relied, and they bowed down at my feet. ",
+   "baseline": "On my third campaign, I marched to the land Ḫatti. Fear of my lordly brilliance overwhelmed Lulî, the king of the city Sidon, and (iii 5) he fled afar into the midst of the sea and disappeared. The awesome terror of the weapon of the god Aššur, my lord, overwhelmed the cities Great Sidon, Lesser Sidon, Bīt-Zitti, Ṣarepta, Maḫalliba, Ušû, (iii 10) Akzibu, (and) Acco, his fortified cities (and) fortresses, an area of pasture(s) and water-place(s), resources upon which he relied, and they bowed down at my feet."
+  },
+  {
+   "id": 90,
+   "src": "tim-me URUDU MAH.MEŠ a-di tim-me {GIŠ}-ere-ni GAL.MEŠ bi-ib-lat {KUR}-ha-ma-nim me-ser URUDU u₃ AN.NA u₂-rak-kis-ma ṣe-er pirig-gal-le-e ul-ziz-ma dap₂-pi ku-lul KA₂.MEŠ-šin e-mid ",
+   "ref": "I fastened bands of copper and tin on magnificent copper columns, as well as on large cedar columns, which are the product of Mount Amanus, then I installed (them) upon lion colossi and positioned cross-beams (upon them) as a cornice for their gates.",
+   "baseline": "I fastened bands of copper on magnificent copper columns, as well as on large cedar columns, which are the product of Mount Amanus, and (then) I installed (them) upon lion colossi and positioned cross-beams (upon them) as a cornice for their gates."
+  },
+  {
+   "id": 98,
+   "src": "GIŠ.UR₃.MEŠ {GIŠ}-ere-ni ṣi-ru-ti tar-bit {KUR}-ha-ma-nim KUR-i el-li u₂-šat-ri-ṣa e-li-šin {GIŠ}-IG.MEŠ li-ia-ri me-ser URUDU nam-ri u₂-rak-kis-ma u₂-rat-ta-a KA₂.MEŠ-šin i-na {NA₄}-pi-i-li pe-ṣe-e ša i-na er-ṣe-et {URU}-ba-la-ṭa-a-a in-nam-ru {d}-ALAD.{d}-LAMMA.MEŠ ṣi-ru-ti u₂-še-piš-ma im-na u₃ šu-me-la u₂-ša₂-aṣ-bi-ta SI.GAR-šin ",
+   "ref": "I roofed them with magnificent beams of cedar grown on Mount Amanus, the holy mountain. I fastened bands of bright copper on doors of white cedar and I installed (them) in their gates. I had magnificent bull colossi fashioned from white limestone that was discovered in the territory of the city Balāṭāya and on the right and left I made (them) hold their door bolts.",
+   "baseline": "I fastened bands of bright copper on doors of white cedar and I installed (them) in their gates. I had magnificent bull colossi fashioned from white limestone that was discovered in the territory of the city Balāṭāya and on the right and left I made (them) hold their door bolt(s)."
+  },
+  {
+   "id": 118,
+   "src": "i-na 4-e ger-ri-ia a-na {KUR}-E₂-{m}-ia-kin₇ lu al-li-ik i-na me₂-ti-iq ger-ri-ia ša {m}-šu-zu-bi {LU₂}-kal-da-a-a a-šib qe₂-reb {ID₂}-a-gam-me i-na {URU}-bi-it-tu-ti aš₂-ta-kan BAD₅.BAD₅-šu₂ šu-u₂ {GIŠ}-TUKUL.MEŠ-ia e-dur₂-ma e-diš ip-par-šid-ma ul in-na-mir a-šar-šu₂ ",
+   "ref": "On my fourth campaign, I marched to the land Bīt-Yakīn. In the course of my campaign, I defeated Šūzubu (Mušēzib-Marduk), a Chaldean who lives in the marshes, at the city Bittūtu. As for him, he  became frightened of my weapons, and (then) he fled alone and his (hiding) place could not be found.",
+   "baseline": "On my fourth campaign, the god Aššur, my lord, encouraged me so that I mustered my numerous troops and ordered the march to the land Bīt-Yakīn. In the course of my campaign, (iii 5') I defeated Šūzubu (Mušēzib-Marduk), a Chaldean who lives in the marshes, at the city Bittūtu. As for him, terror of doing battle with me fell upon him and his heart pounded. He fled alone like a lynx and his (hiding) place could not be found."
+  },
+  {
+   "id": 127,
+   "src": "KUR {m}-{d}-30-PAP.MEŠ-SU MAN KUR aš-šur KUR-ti {URU}-du-ma ša₂ MU šaṭ-ru i-pa-ši-ṭu ana dul-li ša₂ DINGIR LU₂-ti DU₃-šu₂ ",
+   "ref": "Palace of Sennacherib, king of Assyria: Booty of the city Duma. Whoever erases my inscribed name (or) places (it) in the service of a god (or another) person, may the deities ",
+   "baseline": "Palace of Sennacherib, king of Assyria. Whoever erases my inscribed name (or) places (it) in the service of a god (or another) person, may the deity "
+  },
+  {
+   "id": 178,
+   "src": "DUMU {m}-{d}-EN.ZU-ŠEŠ-eri-ba LUGAL ŠU₂ LUGAL KUR aš-šur {KI} DUMU {m}-LUGAL-GI.NA LUGAL ŠU₂ LUGAL KUR aš-šur {KI} GIR₃.NITA₂ KA₂.DINGIR.RA {KI} LUGAL KUR šu-me-ri u₃ ak-ka-de-e ",
+   "ref": "Son of Sennacherib, king of the world (and) king of Assyria, descendant of Sargon (II), king of the world, king of Assyria, governor of Babylon, king of Sumer and Akkad —",
+   "baseline": "Son of Sennacherib, king of the world (and) king of Assyria, descendant of Sargon (II), king of the world, king of Assyria, governor of Babylon, king of Sumer and Akkad —"
+  },
+  {
+   "id": 187,
+   "src": "a-na e-peš šip-ri šu-a-tu₂ aš₂-hu-ut ak-kud ša {d}-UTU {d}-IŠKUR {d}-AMAR.UTU DI.KU₅.GAL DINGIR.MEŠ EN.MEŠ-ia ak-ta-mis ma-har-šu-un ina ma-kal-ti {LU₂}-HAL-u₂-ti UZU.MEŠ tu-kul-ti iš-šak-nu-nim-ma ša e-peš KA₂.DINGIR.RA {KI} ud-du-uš e₂-sag-il₂ u₂-ša₂-aš₂-ṭi-ra a-mu-tu₂ ",
+   "ref": "I was afraid (and) worried to preform that work (and) I knelt before the gods Šamaš, Adad, (and) Marduk, the great judge(s), the gods, my lords. In the diviner’s bowl, trustworthy oracles were established for me, and they had (their response) concerning the (re)building of Babylon (and) the renovation of Esagil written on a liver.",
+   "baseline": "I was afraid (and) worried  to perform that work (and) I knelt before the gods Šamaš, Adad, and Marduk, the great judge(s), the gods, my lords. In the diviner’s bowl, trustworthy oracles were established for me, and they had (their response) concerning the (re)building of Babylon (and) the renovation of Esagil written on a liver."
+  },
+  {
+   "id": 194,
+   "src": "ma-ti-ma ina ah-rat UD.MEŠ NUN EGIR-u₂ ša₂ ina BALA-šu₂ E₂ pa-pa-hi šu-a-ti in-na-hu an-hu-us-su lu-ud-diš šu-mi it-ti šu-mi-šu₂ liš-ṭur MU.SAR-ru-u₂ ši-ṭir MU-ia I₃.GIŠ lip-šu-uš {UDU}-SISKUR BAL-qi₂ it-ti MU.SAR-e-šu₂ liš-kun ik-ri-bi-šu₂ DINGIR.MEŠ i-šem-mu-u₂ ",
+   "ref": "If at any time in the future, during the reign of some future ruler, this cella falls into disrepair, may (that ruler) repair its dilapidated state! May he write my name with his name! May he anoint with oil an inscription written in my name, make an offering, (and) set (that inscription) with an inscription written in his name! The gods will (then) hear his prayers.",
+   "baseline": "If at any time in the future, during the reign of some future ruler, this cella falls into disrepair, may (that ruler) repair its dilapidated state! May he write my name with his name! May he anoint with oil an inscription written in my name, make an offering, (and) set (that inscription) with an inscription written in his name! The gods will (then) hear his prayers."
+  },
+  {
+   "id": 311,
+   "src": "ru-ba-u₂ ur-ki-u₂ e-nu-ma E₂ šu-ut e-nu-hu-ma e-ep-pu-šu {d}-a-šur {d}-IŠKUR u₃ {d}-INANNA-kud-ni-it-tum ik-ri-bi-šu i-ša-am-me₂-u₂ u₃ si₂-ka-ti a-na aš-ri-ša lu-te-er ",
+   "ref": "The gods Aššur, Adad, and Ištar-kudnittu will listen to the prayers of a later prince when that temple becomes dilapidated and he rebuilds (it). May (the same prince) restore my clay cone to its place.",
+   "baseline": "The gods Aššur and Adad will listen to the prayers of a later prince when that terrace becomes dilapidated and he rebuilds (it). May (the same prince) restore my clay cone to its place."
+  },
+  {
+   "id": 351,
+   "src": "sil-la LU₂ da-gil pa-ni ša ra-ma-ni-ia i-na GIŠ.GU.ZA EN-ti-šu u₂-še-ši-ib {m}-ku-un-di-ib-ha-le-e MAN {KUR}-kat-mu-hi a-na KUR aš-šur ub-la i-na arba-il₃ lu a-ku-uṣ KUŠ-šu BAD₃ ša {URU}-",
+   "ref": "silla, a man loyal to me. Kundibḫalê, king of the land Katmuḫu, I brought to Assyria (and) in the city Arbela I flayed (him and) draped his skin over the wall of the city ",
+   "baseline": "By the command of Aššur, my lord, I marched to the land Katmuḫu. The city Šara"
+  },
+  {
+   "id": 419,
+   "src": "li-dam-mi-iq it-ta-tu-u₂-a UD.MEŠ-ia li-ša₂-ri-ik MU.AN.NA.MEŠ-ia li-ša₂-an-di-il lu-ki-in pa-lu-u₂-a {LU₂}-na-ak-ru-ti-ia lik-šu-ud {LU₂}-za-ma-ni-ia li-ša₂-am-qit ",
+   "ref": "Each month, may he make signs of my well-being manifest. May he firmly establish on my head the crown of my royal majesty forever. Make the throne of my lordly person secure in the days to come.",
+   "baseline": "... speak! ... "
+  },
+  {
+   "id": 420,
+   "src": "a-na {d}-EN.ZU a-bi ba-ni-šu-nu li-iq-bu-u₂ SIG₅-ti₃ {d}-nusku SUKKAL ṣi-i-ri su-pe-e-a li-iš-me-e-ma li-iṣ-ba-at a-bu-tu mu-sa-ru-u₂ ši-ṭi-ir šu-um ša₂ {m}-AN.ŠAR₂-ba-an-IBILA LUGAL KUR-aš-šur {KI} a-mu-ur-ma ",
+   "ref": "May En-nigaldi-Nanna, the beloved daughter of my heart, remain in good health in your presence and may her command(s) be firm. May her deeds be pleasing to you (and) may she avoid cultic mistake(s).",
+   "baseline": "whom the king sent to Borsippa "
+  },
+  {
+   "id": 428,
+   "src": "šum-ma LUGAL EN i-qa-bi 02 {NA₄}-{d}-ALAD.{d}-LAMA-MEŠ ... ru-ni 01-en ina {URU}-... 01-en ina {URU}-tas-ti-a-te lu-še-ri-da u₂-ma-a ina {URU}-a-di-a 01-en {NA₄}-{d}-ALAD.{d}-LAMA ša {1}-NUMUN—DU₃ u₂-se-ri-da ša {LU₂}-IGI.DUB ",
+   "ref": "If the king my lord so orders, I could bring down  (the river) two bull colossi that have been finished, one in the city of ... , the other in Tastiate. Now, I have  (already) brought down to Adia one bull colossus of Zeru-ibni; another one belonging to the Treasurer is in Urzuhina.",
+   "baseline": " I transferred the beams which had been damaged to the  intact ones; now, they have been counted by the Palace Herald and  the Treasurer on top of the damaged ones. Perhaps the king, my lord  (now) says: \"Why is it that there appears to be a deficit in the figures?\""
+  },
+  {
+   "id": 451,
+   "src": "a-na LUGAL EN-ia ARAD-ka {1}-{d}-AG—pa-šir lu DI-mu a-na LUGAL EN-ia {d}-30 {d}-NIN.GAL a-na LUGAL EN-ia lik-ru-bu ",
+   "ref": "To the king, my lord: your servant Nabû-pašir. Good health to the king, my lord! May Sin and Nikkal bless the king, my lord!",
+   "baseline": "To the king, my lord: your servant Nabû-pašir. Good health to the king, my lord! May Sin and Nikkal bless the king, my lord!"
+  },
+  {
+   "id": 620,
+   "src": "GAZ-ku i-hab-ba-tu i-šal-la₂-lu ina ŠA₃ UDU.NITA₂ NE-i GUB-za-am-ma an-na GI.NA GIŠ.HUR-MEŠ SILIM-MEŠ UZU-MEŠ ta-mit SIG₅-MEŠ SILIM-MEŠ ša₂ SILIM-tim ",
+   "ref": "Be present in this ram, place (in it) a firm positive answer, favorable designs, favorable, propitious omens by the oracular command of your great divinity, and may I see (them).",
+   "baseline": "Be present in this ram, place (in it) a firm positive answer, favorable designs, favorable, propitious omens by the oracular command of your great divinity, and may I see (them)."
+  },
+  {
+   "id": 663,
+   "src": "ul-tu ŠA₃ UD 26-KAM₂ ša₂ {ITI}-ŠU EN ŠA₃ UD 25-KAM₂ ša₂ {ITI}-NE ",
+   "ref": "From the 26th day of the month Tammuz (IV) to the 25th day of the month Ab (V),",
+   "baseline": ", to the 22nd day of Ab (V) of this year,"
+  },
+  {
+   "id": 867,
+   "src": "ša LUGAL EN iš-pur-an-ni ma-a a-ta-a ta-ha-ru-pu tu-na-me-še ma-a ina IGI {LU₂~v}-EN.NAM ša {URU}-arrap-ha la ta-ad-gul ",
+   "ref": "As to what the king, my lord, wrote to me: \"Why did you set out early without waiting for the governor of Arrapha?\" —",
+   "baseline": "As to the winged hoof about which the king, my lord, wrote me: \"Why is it not finished?\" —"
+  },
+  {
+   "id": 980,
+   "src": "{1}-gab-e {LU₂}-ka-ṣir MI₂-šu₂ AMA-šu 02 DUMU-MEŠ-šu PAB 05 ZI-MEŠ ARAD-MEŠ ša₂ {1}-{d}-EN—A—SUM-na ",
+   "ref": "Gabbê, tailor, his wife, mother, and two sons, a total of 5 persons, servants of Bel-aplu-iddina —",
+   "baseline": "Salamannu, (and) his wife; Musukayu (and) his wife; Urdu-Inurta (and) 2 daughters; in all 7 persons,"
+  },
+  {
+   "id": 1025,
+   "src": "{NA₄}-KIŠIB {1}-{d}-PA-u-a o ša {URU}-til—ha-u₂-ar EN E₂ A.ŠA₃ ad-ru tab-ri-u PU₂ ina tar-ba-ṣu SUM-ni ",
+   "ref": "Seal of Nabû'a of Til-hawar, owner of the house, field, threshing-floor, tabriu and well in the courtyard being sold.",
+   "baseline": "Seal of Habi, owner of the house, field, orchard and vegetable garden being sold."
+  },
+  {
+   "id": 1341,
+   "src": "1 MUL.MUL ana UGU 30 SI₄-ma GUB-iz LUGAL ŠU₂-tu₂ DU₃-uš KUR-su DAGAL-iš ",
+   "ref": "If the Pleiades come close to the top of the moon and stand there:  the king will exercise world dominion, his land will expand.",
+   "baseline": "If the Pleiades come close to the top of the moon and stand there:  the king will exercise world dominion and expand his land."
+  },
+  {
+   "id": 1562,
+   "src": "a-na DUMU—MAN DUMU—MAN EN-ia ARAD-ka {LU₂}-GAL—10-te {LU₂}-GAL—10-te ša {URU}-arba-il₃ lu-u DI-mu a-na DUMU—MAN DUMU—MAN EN-ia {d}-PA {d}-AMAR.UTU ",
+   "ref": "To the crown prince, my lord: your servant, the foreman of the  collegium of ten (scribes) of Arbela. Good health to the crown prince,  my lord! May Nabû and Marduk ",
+   "baseline": "To the king, my lord: your servant, the foreman of the collegium of ten (scribes) of Arbela. Good health to the king, my lord! May Nabû and Marduk bless the king, my lord!"
+  },
+  {
+   "id": 1715,
+   "src": "{1}-EN—DU₃-uš {LU₂}-ENGAR a-di UN-MEŠ-šu₂ {1}-ket-ti-ra-a {LU₂}-ENGAR a-di UN-MEŠ-šu₂ {1}-{d}-IM—SU {LU₂}-ENGAR a-di UN-MEŠ-šu₂ ",
+   "ref": "Bel-epuš, farmer, and his people; Kettirâ, farmer, and his people; Adad-eriba, farmer, and his people.",
+   "baseline": "; NN, farmer, and his people;"
+  },
+  {
+   "id": 2002,
+   "src": "20 UDU-ME 50 GIN₂ KUG.UD NIG₂.ŠID-ME {1}-SUHUŠ-i {LU₂}-A.BA ar₂-ma-a.a it-ti-din {ITI}-BARAG UD ... KAM ",
+   "ref": "Ubrî, the Aramean scribe, gave 20 sheep and 50 shekels of silver, accounts.",
+   "baseline": "In Nisan (I), on the xth day: ... "
+  },
+  {
+   "id": 2100,
+   "src": "ša LUGAL be-li₂ iš-pur-an-ni ma-a {1}-EN—iq-bi ... {LU₂~v}-DUMU—KA₂.DINGIR.RA {KI} {LU₂~v}-DUMU—KA₂.DINGIR.RA {KI} ina ŠA₃ {URU}-de-ri-ma lu šu-u₂ ... la-ka aq-ti-ba-aš₂-šu₂-nu iq-ti-bu-ni ma-a lu la il-la-ka ",
+   "ref": "As to what the king, my lord, wrote to me: \"Bel-iqbi ... the Babylonian should be in Der\" — I went and told it to them, but they said to me: \"He should not come!",
+   "baseline": "Concerning what the king, my lord, wrote to me: \"... six Babylonians to the province ... !"
+  },
+  {
+   "id": 2194,
+   "src": "šum₂-ma LUGAL be-li₂ i-qab-bi MU DINGIR lu-še-la-aš₂-šu₂-nu ur-ki-ti ki-i ša LUGAL be-li₂ i-la-u-ni le-pu-šu₂ ",
+   "ref": "If the king, my lord, so commands, I will swear to them in the name of god. Later on the king, my lord, may do as he deems best.",
+   "baseline": "The king, my lord, may act as he deems best"
+  },
+  {
+   "id": 2195,
+   "src": "EN.NUN-ia a-du-al DINGIR-MEŠ-ni ša LUGAL be-li₂-ia₂ DI-mu i-sak-nu TA@v E₂ LUGAL be-li₂ a-na {KUR}-na-ki-ri {KUR}-na-ki-ri il-lik-u-ni ti-bi {LU₂~v}-KUR₂ mi-nim-mi-ni la-aš₂-šu₂ DI-mu a—dan-niš a-na na-gi-i ša LUGAL be-li₂-ia ",
+   "ref": "The gods of the king, my lord, have provided peace: ever since the king, my lord, went to the country of the enemy, there have been no enemy attacks whatever. The district of the king, my lord, is well indeed.",
+   "baseline": "The land of the king, my lord, is well; the mood of the land is very good."
+  },
+  {
+   "id": 2200,
+   "src": "i-ma-aq-qu-tu u₂-ma-a o an-nu-rig TA@v {1}-PAB—ZALAG₂ a-na GABA ša LUGAL be-li₂-ia₂ it-tal-ka LUGAL be-li₂ dib-bi ṭa-bu-u-ti i-se-e-šu₂ lid-bu-bu LUGAL be-li₂ lu-šar-hi-is-su ba-si lil-li-ka dib-bi DUG₃.GA-MEŠ a-na UN-MEŠ KUR-šu₂ u₃ a-na ŠEŠ-MEŠ-šu₂ liš-kun ",
+   "ref": "Now then he has gone with Ahu-nuri to meet the king, my lord. The king, my lord, should speak kindly with him, and the king, my lord, should give him confidence so he will come and convey the kind words to the people of his country and his brothers.",
+   "baseline": "Now then I have written to the king, my lord; the king, my lord, may do as he deems best."
+  },
+  {
+   "id": 2232,
+   "src": "an-ni-e ina IGI LUGAL EN-ia₂ e-ta-rab nu-uk LUGAL be-li₂ a-na ARAD-šu₂ liš-pu-ra a-ta-a LUGAL ",
+   "ref": "comes to the king, my lord, the king, my lord, should write to his servant\" — why has the king, my lord, not written to me?\"",
+   "baseline": "Let the king, my lord, write to his servant on account of this matter."
+  },
+  {
+   "id": 2269,
+   "src": "a-na LUGAL be-li₂-ia ARAD-ka {1}-... lu DI-mu a-na LUGAL EN-ia {d}-PA {d}-AMAR.UTU a-na LUGAL EN-ia lik-ru-bu ",
+   "ref": "To the king, my lord: your servant PN. Good health to the king, my lord! May Nabû (and) Marduk bless the king, my lord.",
+   "baseline": "To the king, my lord: your servant PN. Good health to the king, my lord! May Nabû and Marduk bless the king, my lord."
+  },
+  {
+   "id": 2320,
+   "src": "aš₂-šu₂ {GIŠ}-LE.U₅.UM ša₂ E₂.KUR-MEŠ ša₂ LUGAL iš-pu-ra um-ma ri-ih-ti pa-aʾ-lu u₃ {GIŠ}-LE.U₅.UM-MEŠ ri-he-e-tu ina ŠU.2 {1}-LUGAL—a-mur-an-ni šu-bi-la en-na a-du-u₂ ul-tu UŠ—{d}-la-gu-du {KI} a-di ",
+   "ref": "Concerning the writing-board of the temples, of which the king wrote to me: \"Send the rest of the work and the remaining writing-boards here through Šarru-amuranni!\" —",
+   "baseline": "Concerning the Arameans of whom the king, my lord, wrote, there are among them Arameans, who came from Uruk. They are now on the shore of the channel of Merodach-Baladan."
+  },
+  {
+   "id": 2450,
+   "src": "a-na di-na-an LUGAL KUR.KUR be-li₂-ia lul-lik d.AG u {d}-AMAR.UTU a-na LUGAL KUR.KUR be-li₂-ia₂ lik-ru-bu ",
+   "ref": ": I would gladly die for the king of the lands, my lord! May Nabû and Marduk bless the king of the lands, my lord! Esaggil and Babylon, the temples of the king of the lands, my lord, are well.",
+   "baseline": "Your servant Ina-tešî-eṭir: I would gladly die for the king of the lands, my lord! May Nabû and Marduk bless the king of the lands, my lord!"
+  },
+  {
+   "id": 2489,
+   "src": "i-se-gu ... il-li-ku-ni ... tak-lu-u₂ {LU₂}-KIN.GI₄.A {LU₂}-KIN.GI₄.A ki-i aš₂-pu-rak-ka gab-ri ši-pir-ti-ia₂ ul aš₂-mi ",
+   "ref": "they went off and came ... Since you had detained them, I sent a messenger to you, but I have not heard an answer to my letter.",
+   "baseline": "I wrote a report, but when I gave it to the eunuchs, they did not ... me."
+  },
+  {
+   "id": 2507,
+   "src": "a-na UGU ša₂ LUGAL be-li₂-a ṭe₃-e-me iš-kun-an-ni um-ma ṭe₃-em ša₂ {LU₂}-ar-a-bi ma-la ta-šem-mu-u₂ ",
+   "ref": "Concerning the matter that the king, my lord, gave me orders about, saying, \"Send me any news about the Arabs that you hear\" —",
+   "baseline": "As to what the king, my lord, wrote: \""
+  },
+  {
+   "id": 2596,
+   "src": "de-ka en-na a-du-u₂ il-ta-nap-pa-ru-niš-šu₂ um-ma ab-kan-na-ši-ma i-na-ka de-ke-e-ma ab-kan-na-ši am—mi₃-ni am—mi₃-ni ... qu ... ",
+   "ref": "Now then, they have been writing to him, saying, \"Lead us away! Raise  your eyes and lead us away! Why ... ",
+   "baseline": "Now why would I ... ?"
+  },
+  {
+   "id": 2630,
+   "src": "u₂-ma-a an-nu-rig i-na ŠU.2 {LU₂}-A—KIN-ia {LU₂}-A—KIN-ia ap-ti-qi-su a-na E₂.GAL u₂-ba-la-šu₂ i-na UD 27-KAM₂ ša {ITI}-ZIZ₂ u₂-ṣu-ni ",
+   "ref": "Now then I have entrusted him in the hands of my messenger. He will bring him to the Palace. They will leave on the 27th of Shebat (XI).",
+   "baseline": "I sent the letter to the Palace on the 25th of Tishri (VII)."
+  },
+  {
+   "id": 2680,
+   "src": "01 NA₄ {d}-en-pi 01 NA₄ {d}-KAL.KAL 01 NA₄ ALAM ša {d}-KAL.KAL 02 NA₄ {d}-GIR₃-MEŠ 02 NA₄-MEŠ UR.MAH-MEŠ 02 NA₄ mi-le-e 02 NA₄-MEŠ {d}-lah₂-mu 01 NA₄ {d}-GUD.DUMU.{d}-UTU 01 NA₄ {d}-KA—EME ",
+   "ref": "one stone (for) Enpi, one stone (for) Kalkal, one stone (for) the Image of Kalkal, two stones (for) the Šakkans, two stones (for) the Lions; two stones (for) the Steps, two stones (for) the Lahmu, one stone (for) the Bull-Son-of-Šamaš; one stone (for) the Mouth-and-Tongue;",
+   "baseline": "two stones (for) the Images of the Palace;"
+  },
+  {
+   "id": 2726,
+   "src": "ki-i a-na {URU}-kur-ba-il₃ pa-an {d}-IM—{d}-ša-la MUN a-na ka-ra-ri-ka-ni {d}-IM—{d}-ša-la TI.LA mu-uh-ru ta-qab-bi ",
+   "ref": "When you are to strew salt before Adad-Šala in Kurbail, you say: “Adad-Šala, accept (sg.) life!” ",
+   "baseline": "When you are to strew salt before Adad in Kilizi, you say: “Adad-Enlil, accept (sg.) life!” "
+  },
+  {
+   "id": 2765,
+   "src": "ma-ka-su a-na {d}-a-nun-na-ki GAR-an I₃-MEŠ LAL₃ KAŠ-MEŠ BAL-qi₂ 02-šu₂ {ZID₂}-MAD.GA₂ ŠUB-di {DUG}-pa-ga-al GEŠTIN BAL-qi₂ ši-ir-qu ta-šar-raq I₃-MEŠ LAL₃ KAŠ-MEŠ BAL-qi₂ 02-šu₂ {ZID₂}-MAD.GA₂ ŠUB-di KI ",
+   "ref": "You place a plate for the Anunnaki, (and) libate oil, honey, and beer. You throw finest flour twice, pour a libation bowl of wine, make a flour/incense-offering, (and) pour oil, honey and beer. You throw finest flour twice, pour ",
+   "baseline": "into a pit, make a flour/incense-offering, pour oil, honey and beer, and sing, “"
+  }
+ ],
+ "sumerian": [
+  {
+   "pid": "P480378",
+   "src": "kiszib3 lu2#-kal#-la",
+   "ref": "under seal of Lukalla;",
+   "baseline": "under seal of Lukalla;",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P458742",
+   "src": "dumu na-sa6-ga",
+   "ref": "son of Nasaga,",
+   "baseline": "son of Ur-Dumuzida,",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P464286",
+   "src": "5(ban2) ninda 3(ban2) kasz du",
+   "ref": "5 ban2 bread, 3 ban2 beer, regular,",
+   "baseline": "3 ban2 bread, 3 ban2 common beer,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P205914",
+   "src": "nig2-ka9-ak sze szuku-ra",
+   "ref": "accounts,  barley of distribution,",
+   "baseline": "accounts of grain",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P102738",
+   "src": "a2-bi 2(disz) gin2-ta#",
+   "ref": "the labor: 2 shekels (silver per worker-year) each,",
+   "baseline": "the labor: 2 shekels,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P432306",
+   "src": "lugal an ub-da limmu2-ba-ka-sze3",
+   "ref": "and king of the four world quarters,",
+   "baseline": "and king of Sumer and Akkad,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P432160",
+   "src": "lugal uri5{ki}-ma",
+   "ref": "king of Ur.",
+   "baseline": "king of Ur,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P100281",
+   "src": "nu-banda3 e-lu-da-an",
+   "ref": "supervisor: Elu-dan;",
+   "baseline": "(and) the nubanda Niridagal.",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P430373",
+   "src": "dumu ur-{d}lamma",
+   "ref": "son of Ur-Lamma,",
+   "baseline": "Ur-Lamma, son of Ur-nig,",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P102338",
+   "src": "u4 2(u) 2(disz)-kam",
+   "ref": "22nd day,",
+   "baseline": "11th day,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P432138",
+   "src": "iri-ni {gi}suhurx(KA)-ta",
+   "ref": "May his city out among the reed huts(?)",
+   "baseline": "in the ‘street’ located,",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P430554",
+   "src": "lugal kal-ga",
+   "ref": "strong king,",
+   "baseline": "strong king,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P102320",
+   "src": "iti ezem-an-na",
+   "ref": "month: “Festival of An,”",
+   "baseline": "month: “Festival of An,”",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P430562",
+   "src": "lugal uri5{ki}-ma",
+   "ref": "king of Ur,",
+   "baseline": "king of Ur,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P112176",
+   "src": "ki lu2-{d}utu-ta",
+   "ref": "from Lu-Utu,",
+   "baseline": "from Lu-Utu.",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P452212",
+   "src": "dumu ur-mes",
+   "ref": "son of Ur-mes.",
+   "baseline": "Ur-mes, son of Ur-nig,",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P293351",
+   "src": "szu ba-ti",
+   "ref": "receive;",
+   "baseline": "received;",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P205489",
+   "src": "e2 usz-bar e2-gal",
+   "ref": "house of weavers of the palace,",
+   "baseline": "in the weaving-houses",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P273491",
+   "src": "szu-gid2 e2-muhaldim-sze3",
+   "ref": "šugid-offerings for the kitchen,",
+   "baseline": "šugid for the kitchen;",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P430385",
+   "src": "lugal kal-ga",
+   "ref": "strong king,",
+   "baseline": "strong king,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P202956",
+   "src": "e2 lugal-igi",
+   "ref": "the house of Lugal-igi,",
+   "baseline": "hosue of Ninura.",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P368371",
+   "src": "lu2#-{d}nin-[gir2-su] dumu ba-zi#",
+   "ref": "of Lu-Ningirsu, son of Bazi,",
+   "baseline": "of Lu-Ningirsu, son of Bazi,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P457829",
+   "src": "dumu ba-gi-na",
+   "ref": "son of Bagina.",
+   "baseline": "son of Bagina.",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P432283",
+   "src": "na-ra-am {d}en-lil2",
+   "ref": "beloved of Enlil,",
+   "baseline": "and in the orchards of Enlil",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P211702",
+   "src": "mu us2-sa {d}szu-{d}suen lugal-e bad3 mar-tu mu-ri-iq-ti-id-ni-im mu-du3",
+   "ref": "year following: “Šū-Suen, the king, the Amorite wall muriq-tidnim erected.”",
+   "baseline": "year following: “Šū-Suen, the king, the Amorite wall erected.”",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P458713",
+   "src": "szandana {d}en-lil2-la2",
+   "ref": "š. of Enlil,",
+   "baseline": "š. of Enlil,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P361738",
+   "src": "tug2! nin-i7-ki-ag2",
+   "ref": "textile (for) Nin-esir-kiag,",
+   "baseline": "labor of weaving;",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P108044",
+   "src": "[x] szuku zi3 [x] hal-ha",
+   "ref": "... alllocations ... distributed,",
+   "baseline": "1 gur n sila3 flour,",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P432334",
+   "src": "mu-ni bi2-ib2-sar-a",
+   "ref": "the one who shall write his name on it,",
+   "baseline": "and write his own name on it,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P131741",
+   "src": "2(u) 2(disz) 1/2(disz) sar kin sahar",
+   "ref": "22 1/2 (volume-)sar soil,",
+   "baseline": "30 sar work for barley rations,",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P100116",
+   "src": "sila-a gal2-la",
+   "ref": "in the ‘street’ located,",
+   "baseline": "accounts of barley,",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P430135",
+   "src": "nita kal-ga",
+   "ref": "strong man,",
+   "baseline": "strong man,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P103221",
+   "src": "3(u) udu sa2-du11 {d}gu-la",
+   "ref": "30 rams, regular offerings of Gula;",
+   "baseline": "3 sheep, the regular offerings",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P108651",
+   "src": "1(u) la2 3(ban2) 5(disz) sila3 sze gur",
+   "ref": "10 gur less 3 ban2 5 sila3 barley,",
+   "baseline": "24 gur 1 barig 4 ban2 less 1 sila3 barley",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P432125",
+   "src": "nin ku3 nun-na",
+   "ref": "Ninkununa,",
+   "baseline": "Ninkununa",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P465398",
+   "src": "ur-gi4-isz{ki} mu-x-gi4#-isz |EZENxX|?-NI-{d}iszkur",
+   "ref": "Urkeš, Mukiš, ...-Adad,",
+   "baseline": "After Šu-Erra had sworn,",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P432317",
+   "src": "e2-gal ki-ag2-ga2-ni",
+   "ref": "his/her beloved temple",
+   "baseline": "her beloved storehouse,",
+   "baseline_how": "masked"
+  },
+  {
+   "pid": "P211450",
+   "src": "ugula lu2-{d}szara2 dumu du10-ga",
+   "ref": "under foreman Lu-Šara, son of Duga,",
+   "baseline": "Lu-Šara is the foreman, son of Lugal-inim-gina.",
+   "baseline_how": "jaccard"
+  },
+  {
+   "pid": "P407057",
+   "src": "1(u) 3(disz) szeg9-bar-munus",
+   "ref": "13 does,",
+   "baseline": "1 deer doe,",
+   "baseline_how": "exact"
+  },
+  {
+   "pid": "P455521",
+   "src": "dumu du11-ga",
+   "ref": "son of Duga.",
+   "baseline": "son of Duga.",
+   "baseline_how": "exact"
+  }
+ ],
+ "sumerian_repair_note": "rows [12, 13, 28, 29, 35, 36] replaced on 2026-10-15 because their CDLI reference was a placeholder ('xxx'); baselines recomputed against the placeholder-free memory"
+}
