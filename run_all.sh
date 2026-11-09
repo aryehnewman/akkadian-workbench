@@ -11,3 +11,5 @@ echo "== H3 Akkadian test-set overlap";              python3 scripts/h03_akkadia
 echo "== H5 CDLI Sumerian benchmark";                python3 scripts/h05_sumerian_cdli_benchmark.py | sed -n '1,14p'
 echo "== H6 template memory, 5-fold validation";     [ -f cache/ur3_lines.tsv.gz ] || python3 scripts/build_cache.py; python3 scripts/h06_lookup_translate.py validate | grep -E "^  (L0|L1|L2|C|none|covered|composed|L2 exact)"
 echo "== H7 full-corpus draft";                     python3 scripts/h07_translate_residue.py | grep -v "^name classifier\|^memory:"
+echo "== H8 200-line blind Akkadian test";           python3 scripts/h08_blind_akkadian_200.py score | sed -n '1,8p'
+echo "== H9 ATAE draft (assembles whatever batches are in results/atae_model)"; python3 scripts/h09_assemble_atae.py | grep -v "missing output" | tail -4

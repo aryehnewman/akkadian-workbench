@@ -197,6 +197,76 @@ the output against the tablets, and the tier-C lines say so themselves.
 
 ---
 
+## H8 — On novel lines, blind model reading beats the trained Akkadian NMT in every genre
+
+**Claim.** H2's 22-line result (model ≈ NMT on BLEU, ahead on chrF, on lines without a training twin) holds on a
+sample large enough to quote, and does not depend on genre.
+
+**Test.** `scripts/h08_blind_akkadian_200.py`: all test lines with nearest-training Jaccard < 0.5 (H3), ≥ 4 tokens,
+≤ 2 lacunae, reference ≥ 3 words, bucketed by a cue-based genre heuristic; 40 drawn per bucket (seed 8). The model
+translated `results/h08_sources.txt` blind into `results/h08_model.txt` (one line whose reference had been printed
+during H4 debugging was excluded before scoring: n = 199). Scored next to the copy-nearest-neighbour baseline and the
+published NMT output on the identical lines.
+
+**Result** (BLEU / chrF):
+
+| genre | n | copy | published NMT | model (blind) |
+|---|---|---|---|---|
+| letters | 40 | 16.4 / 30.2 | 24.2 / 37.7 | **36.3 / 58.1** |
+| queries, omens, rituals | 40 | 25.8 / 38.4 | 27.1 / 41.9 | **38.2 / 60.7** |
+| legal, administrative | 40 | 20.9 / 32.8 | 29.8 / 48.1 | **35.8 / 59.5** |
+| royal inscriptions | 39 | 23.9 / 38.1 | 20.4 / 35.6 | **40.7 / 61.4** |
+| other | 40 | 25.5 / 38.5 | 27.2 / 41.3 | **37.3 / 57.2** |
+| all | 199 | 22.8 / 35.6 | 25.2 / 40.1 | **38.2 / 59.5** |
+
+The model's blind score on *novel* lines (38.2) equals the NMT's published score on its *whole* test set (37.5), half
+of which the NMT had seen in training. The weakest model lines are fragments whose reference carries context the line
+itself does not ("2 qa 1/2 NINDA" → "Two qa, one half akalu").
+
+**Verdict: SUPPORTED.** Lookup is the wrong tool for Akkadian and the trained NMT adds little beyond lookup; reading
+is what works, with the standing caveat that the model may have met these public translations in pretraining.
+
+---
+
+## H9 — The ATAE backlog: 21,592 untranslated Neo-Assyrian archival lines, read text by text
+
+**Claim.** The 1,311 texts the Akkademia authors ran their model over (`NMT_input/for_translation.tr`) can be given
+usable draft translations by the model reading each tablet whole, and the published model's output on them is not
+usable.
+
+**Design.** Lines grouped by text into 43 batches of ≈ 500; each batch translated by a model instance following
+`data/akkadian/atae_batches/INSTRUCTIONS.md` (SAA conventions, logogram values, flags ok / damaged / uncertain, no invention
+for broken signs); `scripts/h09_assemble_atae.py` validates row-for-row alignment, assigns tiers (A formula, B free
+text, C damaged/uncertain), and writes the lines next to the published model's output. Template memory from the 56 k
+parallel lines was tried first and covered 3.5 % of the backlog, mostly wrongly (whole-formula translations attached
+to fragments), so it is not used.
+
+**Result so far — first tranche, batches 1–8 of 43** (`results/atae_draft_translations.tsv`, 4,054 lines of 310
+texts, 19 % of the backlog; every batch file validated row-for-row against its input):
+- flags: ok 2,157 (53 %), damaged 1,741 (43 %), uncertain 156 (4 %); tiers A 600 (stock formula), B 1,557, C 1,897.
+- Judge-free checks on the same lines, model vs published NMT:
+  - opening of formula lines: witness 556/556 vs 556/556; fingernail 52/52 vs 52/52; month 68/70 vs 70/70;
+    **seal 28/28 vs 15/28**.
+  - witness names spelled purely with syllables (so the right rendering is known): **model 45/50, NMT 30/50**.
+  - self-consistency on 155 lines whose source recurs ≥ 3 times: the model gives its modal translation in 90 %
+    (variation is wording: "mule-stable men" / "attendants").
+- Agreement between the two systems on the 2,157 undamaged lines: mean chrF 45.9; 786 lines (36 %) below 30, i.e.
+  substantively different translations. The published model is sound on the stock clauses it saw in SAA 6/14
+  ("The money is paid completely") and unreliable off them: `09 qa {LU₂}-NAR-MEŠ {KUR}-me-li-da-a.a` "9 qa, the
+  Melidean musicians" → "9 'litres' of spiced bread"; `la i-rab-bi` "it shall not increase" → "will not say";
+  `ina 1/2 GIN₂-šu₂-ma GAL-bi` "it shall increase by 1/2 shekel per shekel" → "by 50 shekel per shekel";
+  `NA₄.KIŠIB {m}-SUHUŠ-aš-šur A {m}-bu-luṭ` "Seal of Ubru-Aššur, son of Buluṭ" → ", son of Ubru-Aššur, vice-regent
+  of Aššur". 74 of its 4,054 outputs here contain no letter at all.
+- `results/h09_check_sample.tsv`: 300 rows (100 A / 120 B / 80 C) with both systems' output and empty verdict
+  columns.
+
+**Verdict: SUPPORTED on the tranche, by the checks that need no judge; UNCHECKED by a human.** The remaining 35
+batches (17,538 lines) are prepared in `data/akkadian/atae_batches/` and run with the same instructions; the
+assembler picks up whatever is in `results/atae_model/`. (An earlier run of these 8 batches was lost with its
+workspace on 2026-11-09 and redone; finished batches are now copied to persistent storage as they land.)
+
+---
+
 ## Open / next
 
 - H6: n-gram fragment restoration on Akkadian (Fetaya et al. 2020 comparison) — not started.

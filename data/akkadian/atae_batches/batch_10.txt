@@ -1,0 +1,494 @@
+# text P225210 (25 lines)
+P225210.1	ṣu-pur {1}-ab-di-i
+P225210.2	ṣu-pur {1}-aš-šur-x x x
+P225210.3	ṣu-pur {1}-ma-x+x-x-a-ta-ra
+P225210.4	PAB 03 LU₂-MEŠ EN A.ŠA₃.GA
+P225210.8	E₂ x ANŠE A.ŠA₃.GA
+P225210.9	ina ma-za-ru-ti
+P225210.10	ina ŠA₃ {GIŠ}-BAN₂ ša₂ 10
+P225210.11	ina 01 qa URUDU-MEŠ
+P225210.12	ina ŠA₃ 12 MA.NA URUDU
+P225210.13	{1}-man-nu-ki-d.EN x x
+P225210.14	u₂-tap-piš i-si-qi
+P225210.15	kas-pu ga-mur ta-din
+P225210.16	A.ŠA₃.GA x x x x x
+P225210.18	tu-a-ru de-nu la-aš-šu
+P225210.19	man-nu lu {1}-man-nu-ki-{d}-EN
+P225210.23	x ub-ta-ʾu-u-ni x x
+P225210.24	x {ANŠE}-KUR.RA UD-MEŠ x
+P225210.25	x {ANŠE}-har-ba-ka-ni x
+P225210.26	ina GIR₃.2 {d}-MAŠ.MAŠ u₂-še-rab
+P225210.27	x GU₂.UN AN.NA a-na {LU₂}-EN.NAM URU-šu₂
+P225210.28	kas-pu ina 10-MEŠ-te ina EN-MEŠ-šu₂ GUR
+P225210.29	ina de-ni-šu₂ DUG₄.DUG₄ NU TI
+P225210.31	IGI {1}-{d}-MAŠ-PAB-AŠ IGI {1}-PAB-x+x
+P225210.32	IGI {1}-qa-li-i x x x x
+P225210.33	lim-me {1}-{d}-MAŠ-x x x
+
+# text P225211 (25 lines)
+P225211.2	ṣu-pur {1}-ka-pa-ta-ni
+P225211.3	EN A.ŠA₃
+P225211.7	02 {GIŠ}-GU.ZA-MEŠ-te
+P225211.8	01-te E₂ 1 BAN₂ 01-te E₂ 3 BAN₂
+P225211.9	PAB 4 BAN₂ A.ŠA₃ SUHUR {1}-ha-an-ni-i
+P225211.10	SUHUR {1}-sa-ra-an u₂-piš
+P225211.11	{1}-sa-ra-a-na ina ŠA₃ x MA.NA URUDU
+P225211.12	il-qi kas-pu ga-mur
+P225211.13	ta-din A.ŠA₃ za-rip
+P225211.14	laq-qi tu-a-ru de-nu
+P225211.15	DUG₄.DUG₄ la-a-šu
+P225211.17	ša GIL-u-ni
+P225211.18	x MA.NA KUG.UD
+P225211.20	x MA.NA KUG.GI
+P225211.21	a-na {d}-MAŠ SUM-an
+P225211.22	kas-pu a-na EN-MEŠ-šu
+P225211.23	a-na 10-MEŠ-te GUR
+P225211.24	ina de-ni-šu₂ DUG₄.DUG₄-ma NU TI
+P225211.26	IGI {1}-ha-an-ni-i
+P225211.27	IGI {1}-me-ʾi-su
+P225211.28	IGI {1}-10-im-me
+P225211.29	IGI {1}-aš-šur-PAB
+P225211.30	IGI {1}-x-na-nu
+P225211.33	x x x x x+x šu₂ x+x x x x
+P225211.34	x x x+x x x ṣa-bit IM
+
+# text P225212 (10 lines)
+P225212.1	ṣu-pur {1}-{d}-PA-re-ṣu-u-a
+P225212.5	E₂ ep-šu₂ a-di {GIŠ}-UR₃-MEŠ-šu₂
+P225212.6	a-di {GIŠ}-IG-MEŠ-šu₂ u₂-piš-ma {1}-10-x
+P225212.7	TA IGI {1}-{d}-PA-re-ṣu-u-a
+P225212.8	ina ŠA₃-bi x MA.NA URUDU-MEŠ
+P225212.9	il-qi kas-pu gam-mur ta-din
+P225212.10	E₂ šu-a-tu₂ za-rip laq-qi
+P225212.11	tu-a-ru de-nu DUG₄.DUG₄ la-aš₂-šu
+P225212.12	x x+x x x x ina KUR ma-ti-ma
+P225212.13	x x-u-ni a x+x x x
+
+# text P225213 (16 lines)
+P225213.5	x x x x GAR-an 02 ANŠE.KUR.RA-MEŠ UD-MEŠ
+P225213.6	ina GIR₃.2 aš-šur i-rak-kas 04 {ANŠE}-har-ba-kan-ni
+P225213.7	ina GIR₃.2 {d}-MAŠ.MAŠ u₂-še-rab 01 GU₂.UN AN.NA
+P225213.8	ana {LU₂}-EN.NAM URU-šu₂ SUM-an kas-pu ana 10-MEŠ-ti
+P225213.9	ana EN-šu₂ GUR ina de-ni-šu₂ DUG₄.DUG₄ la TI-qi₂
+P225213.11	IGI {1}-mu-šal-lim-{d}-15 {LU₂}-{GIŠ}-GIGIR x
+P225213.12	IGI {1}-x x-ri-sa {LU₂}-{GIŠ}-GIGIR x
+P225213.13	IGI {1}-x x x IGI {1}-is-da-a-x x
+P225213.14	IGI {1}-EN-A-PAB IGI {1}-ba-li-x+x x
+P225213.15	IGI {1}-ab-di-a-ta-ra IGI {1}-x x+x
+P225213.16	IGI {1}-rib-a.a IGI {1}-BE-x+x-x+x
+P225213.17	IGI {1}-x x x x IGI {1}-{d}-PA-SU
+P225213.18	IGI {1}-kaš-ša-a.a IGI {1}-ARAD-PAB-MEŠ-šu₂
+P225213.19	IGI {1}-{d}-PA-še-zib-a-ni ṣa-bit ṭup-pi
+P225213.20	x x lim-me {1}-{d}-UTU-GIN-du-gul
+P225213.22	x x x x x x
+
+# text P225214 (19 lines)
+P225214.4	x x MA.NA KUG.x
+P225214.5	ina bur-ki {d}-MAŠ a-šib {URU}-kal-hi GAR-an
+P225214.6	02 GU₂.UN AN.NA ana {LU₂}-EN.NAM URU-šu₂
+P225214.7	SUM-an 04 {ANŠE}-KUR.RA-MEŠ BABBAR-MEŠ x
+P225214.8	x x x ša {URU}-x+x x x x x x x x
+P225214.9	kas-pu ana 10-MEŠ ana EN-MEŠ-šu₂ GUR-ra
+P225214.10	ina de-ni-šu₂ DUG₄.DUG₄-ma la TI
+P225214.12	IGI {1}-ha-x x x x x x
+P225214.13	IGI {1}-x x-ri x x
+P225214.14	IGI {1}-la-x-be x x
+P225214.15	IGI {1}-ba-x x x x
+P225214.16	IGI {1}-ab-di-x x
+P225214.17	IGI {1}-PAB-si-x x
+P225214.18	IGI {1}-a-ra x x
+P225214.19	IGI {1}-GIR₃.2-U.GUR x x
+P225214.20	IGI {1}-{d}-MAŠ-x x x
+P225214.21	IGI {1}-{d}-PA-še-x x x x
+P225214.22	ina {ITI}-GUD x x
+P225214.23	lim-me {1}-x x x x
+
+# text P225215 (14 lines)
+P225215.2	ina UD-01-KAM₂ ša {ITI}-ZIZ₂
+P225215.3	{1}-U.U-iq-bi TA {1}-ta-ta-a.a
+P225215.4	i-lu-ku i-nar-ma-ak-te
+P225215.5	ša zu-qa-ri i-ta-mi-u
+P225215.6	ma-a BE-ma 9 BAN₂ NUMUN U₂ ina ŠA₃ A.ŠA₃
+P225215.8	ša {LU₂}-GAL-E₂.GAL la a-ru-šu-u-ni
+P225215.10	04 MA KUG.UD TUR-su la a-din-u-ni
+P225215.12	ma-a ša šib-ši ša₂ nu-sa-hi
+P225215.13	BE-ma tu-ru-u-ni TA ŠA₃ DINGIR
+P225215.14	03 ANŠE 2 BAN₂ {ŠE}-BAR a-na {LU₂}-GAL-E₂.GAL
+P225215.15	i-du-nu {ITI}-AB UD-24-KAM₂
+P225215.16	IGI {1}-{d}-PA-sa-gib₂ IGI {1}-aš-šur-MAN-PAB
+P225215.17	IGI {1}-{d}-ŠU₂-MAN-PAB IGI {1}-aš-šur-KUR-LAL-in
+P225215.18	IGI
+
+# text P225216 (19 lines)
+P225216.2	x x KUG.UD
+P225216.3	x x x+x
+P225216.4	x x x A.BA-KUR
+P225216.5	x x x x
+P225216.6	x x x x
+P225216.7	x+x {1}-{d}-MAŠ-na-din-x x
+P225216.8	EN x x x x+x
+P225216.9	IGI {1}-x+x x x x x
+P225216.11	IGI {1}-x-x-ana-15 A {1}-gab-ri-i
+P225216.12	IGI {1}-HA.LA-a.a
+P225216.13	IGI {1}-suk₃-15 A {1}-EN-DINGIR-E-u-ni
+P225216.15	IGI {1}-sa-i-li-i
+P225216.16	IGI {1}-si-si-i
+P225216.17	IGI {1}-ba-la-su
+P225216.18	IGI {1}-15-E₂.GAL-u-a
+P225216.19	IGI {1}-kab-ti-i
+P225216.20	IGI {1}-{d}-BA.U₂-AŠ
+P225216.21	IGI {1}-{d}-MAŠ-šal-lim
+P225216.23	IGI {1}-15-SUM-MU
+
+# text P225217 (2 lines)
+P225217.1	sa-ri-a.a-nu AN.BAR
+P225217.2	ša {URU}-di-maš-qa
+
+# text P225218 (4 lines)
+P225218.1	07-me 84
+P225218.2	{GIŠ}-BAN-MEŠ
+P225218.3	ša {URU}-ar-pad-da
+P225218.5	lim-me {1}-man-nu-ki-10
+
+# text P225219 (7 lines)
+P225219.2	30 ANŠE {ŠE}-BAR ša mar-x+x
+P225219.3	ša šad-daq-diš
+P225219.4	{1}-{d}-PA-MU-GIŠ
+P225219.6	ŠU.2 {LU₂}-GAL-E₂.GAL
+P225219.8	e-tar-ba 0
+P225219.10	ina UGU x+x x
+P225219.11	x x i-x x
+
+# text P225223 (4 lines)
+P225223.2	x x x x+x x x x x x x
+P225223.3	{1}-aš-šur-PAB-AŠ MAN ŠU₂ MAN KUR-aš-šur
+P225223.4	DUMU {1}-{d}-30-PAB-MEŠ-SU MAN ŠU₂ MAN KUR-aš-šur
+P225223.5	ša₂ ina ŠA₃-bi GIG LAL-u-ma diš bi
+
+# text P225224 (1 lines)
+P225224.1	KUR {1}-30-MAN-GAR
+
+# text P225225 (21 lines)
+P225225.2	IM {1}-SUHUŠ-{d}-PA
+P225225.3	a-na {1}-{d}-UTU-ZALAG₂
+P225225.4	{LU₂}-DUMU-šip-ri
+P225225.5	ša e-gir-tu₂
+P225225.6	u₂-bal-ka-ni
+P225225.7	{GIŠ}-mu-gir i-si-šu₂ x
+P225225.8	ša {GIŠ}-ut-tar SIG₅
+P225225.9	di-i-ni
+P225225.10	15 MA.NA AN.BAR
+P225225.12	ša pa-ni-ka
+P225225.14	07 1/2 MA.NA AN.BAR
+P225225.15	a-na {1}-{d}-PA-MAN-PAB
+P225225.16	di-i-ni
+P225225.17	07 1/2 MA.NA AN.BAR
+P225225.18	a-na {URU}-kal-hi-a.a
+P225225.19	di-i-ni
+P225225.20	BE-ma la i-ma-gur₂-ru
+P225225.21	IGI-MEŠ ina UGU-hi-šu₂
+P225225.22	ṣa-bi-te
+P225225.23	eli-ṭu di-ni
+P225225.25	lu-bi-lu-u-ni
+
+# text P225226 (25 lines)
+P225226.2	01 GU₂ URUDU ša {GIŠ}-ŠA₃.GIR₂-MEŠ SUM-an
+P225226.3	GUD.NITA₂ ša {1}-10-PAB-PAB SUM-an
+P225226.4	x pa-ni-šu₂
+P225226.5	na-mur-tu₂ ša {ŠE}-PAD-MEŠ
+P225226.6	ša {ŠE}-IN.NU ki-i AD-MEŠ-šu₂-nu AD-AD-MEŠ-šu₂-nu
+P225226.7	i-da-nu-ni šu-nu i-du-nu
+P225226.8	e-ṣa-du ša {URU}-ni-ir-gi
+P225226.9	e-ṣi-du {URU}-ŠE la i-lu-ku
+P225226.10	šum₂-ma dul-lu ina E₂ {LU₂}-UŠ-IGI.DUB
+P225226.11	{LU₂}-u₂-ra-si ša {LU₂}-qi-ru-te i-du-nu
+P225226.12	{LU₂}-SIMUG.URUDU {LU₂}-SIMUG-AN.BAR
+P225226.13	TA ŠA₃-bi za-ku-u
+P225226.14	PAB an-ni-u ša {LU₂}-NAGAR-MEŠ
+P225226.17	20 {LU₂}-IGI.DUB {URU}-NINA ba-GIŠ
+P225226.18	12 {URU}-sa-me-ri-na
+P225226.19	10 {1}-DINGIR-da-la-a ša-E₂-02-e
+P225226.20	02 {1}-tu₂-u-a
+P225226.21	01 {1}-ur-la-a.a
+P225226.22	60 u₂-ma-a
+P225226.23	PAB 97 {KUŠ}-duh-ši-e a-kil-tu₂
+P225226.24	TA IGI DUMU {1}-EN-SUM
+P225226.25	01-me ša 50 {UDU}-MAŠ₂.GAL-MEŠ
+P225226.26	50 ša mid-li
+P225226.27	36 ša SIPA BUR
+P225226.28	PAB 01-me 86
+
+# text P225227 (7 lines)
+P225227.2	15 {DUG}-ŠAB-MEŠ
+P225227.3	pa-ni-a-te
+P225227.4	02 ur-ki-a-te
+P225227.5	PAB 17 {DUG}-ŠAB-MEŠ
+P225227.7	ina E₂.GAL ma-šar-ti
+P225227.8	{URU}-kal-hi
+P225227.9	{ITI}-NE UD-16-KAM
+
+# text P225228 (22 lines)
+P225228.2	09 GU₂ 21 MA E₂-{d}-PA
+P225228.3	15 GU₂ 19 MA E₂-{d}-LAL₂
+P225228.4	19 GU₂ 04 1/2 MA E₂-{GIŠ}-NA₂
+P225228.5	06 GU₂ a-na 06 ha-aṣ-bi RI
+P225228.6	01 GU₂ 26 MA a-na 15 x x x x na {d}-30 {d}-NIN.GAL
+P225228.7	PAB 52 GU₂ 10 1/2 MA {URU}-kal₃-zu
+P225228.9	36 GU₂ 10 MA a-na 01-te x+x x+x
+P225228.10	14 GU₂ 10 MA E₂-d.EN
+P225228.11	15 GU₂ 18 MA E₂-{d}-PA
+P225228.12	07 GU₂ 02 MA a-na 53 x x x x
+P225228.13	PAB 72 GU₂ 02 MA {URU}-arba-il₃
+P225228.15	81 GU₂ 17 MA {URU}-x+x x x x
+P225228.17	51 GU₂ 23 MA x x x x x
+P225228.18	17 GU₂ 10 MA ša x x x x
+P225228.20	PAB 69 GU₂ 02 x MA x x x x
+P225228.23	13 GU₂ x x x x x x x x
+P225228.25	PAB x x x x x+x x x
+P225228.26	PAB x-me 90-x GU₂ 12 MA x
+P225228.27	x x x 08 04
+P225228.28	{1}-ha-di-li-pu-šu₂
+P225228.29	{1}-{d}-UTU-GIN-PAB {1}-EN-SU
+P225228.31	x x x 61 x x x x
+
+# text P225229 (36 lines)
+P225229.2	x x x x x MA.NA x x x
+P225229.3	x x x x x MA.NA x x x
+P225229.4	x x x x 25 MA.NA KUG.GI
+P225229.5	x x x x+x {GIŠ}-ZU₂.AM.SI-MEŠ
+P225229.6	x x x+x x qa-a.a PAB ša E₂-{d}-PA
+P225229.8	x x x x MA.NA KUG.GI x+x x x x
+P225229.10	x x x x x x KUG.GI
+P225229.11	PAB an-ni-u E₂ qa-ba-si-i
+P225229.13	x x x x.NA 03 LIMMU₂-MEŠ KUG.GI
+P225229.14	x x x x.NA 03 LIMMU₂-MEŠ KUG.GI
+P225229.17	x x+x UR.IDIM x x x+x x x+x x x
+P225229.18	x KUŠ₃ GID₂ 01 KUŠ₃ DAGAL PAB 04 KUŠ₃ x x x
+P225229.19	x KUŠ₃ GID₂ 01 KUŠ₃ DAGAL PAB 04 KUŠ₃ {GIŠ}-GAG-MEŠ
+P225229.20	x KUŠ₃ ru-ṭu GID₂ 02 KUŠ₃ 02 pu-uš-ki ku-bur
+P225229.21	x 02 KUŠ₃ {GIŠ}-hu-tu-u₂ PAB an-ni-u E₂-{d}-MES
+P225229.23	PAB an-ni-ma ša E₂-{d}-PA
+P225229.25	x KUŠ₃ GID₂ 02 KUŠ₃ ku-bur PAB 08 KUŠ₃ {GIŠ}-hu-tu-u₂
+P225229.26	x KUŠ₃ ru-ṭu GID₂ 01 KUŠ₃ ru-ṭu DAGAL la-a-nu
+P225229.27	x KUŠ₃ ru-ṭu GID₂ 01 KUŠ₃ ru-ṭu DAGAL SAG.DU
+P225229.28	ru-ṭu GID₂ 02 pu-uš-ki DAGAL ša 01 qar-ni
+P225229.29	ru-ṭu GID₂ 02 pu-uš-ki DAGAL ša GIR₃.2
+P225229.30	PAB 06 KUŠ₃ x SUHUR.MAŠ₂.KU₆ PAB 13 KUŠ₃ 02 SUHUR.MAŠ₂
+P225229.31	01 KUŠ₃ ru-ṭu GID₂ x ru-ṭu DAGAL GABA a-di SAG.DU-ša₂
+P225229.32	02 KUŠ₃ GID₂ 01 KUŠ₃ ku-bur x ša la-a-ni
+P225229.33	ru-ṭu GID₂ ru-ṭu DAGAL ša 01 a-hu
+P225229.34	PAB 07 KUŠ₃ ša 01 KU₆.LU₂.U₁₈.LU x x x
+P225229.35	PAB an-ni-i ša E₂ 0 qa-ba-si-e
+P225229.37	04 KUŠ₃ ru-ṭu GID₂ 02 KUŠ₃ 02 pu-uš-ki ku-bur ša {GIŠ}-hu-te-e
+P225229.38	x KUŠ₃ GIR₃.PAD.DU GID₂ 01 KUŠ₃ GIR₃.PAD.DU DAGAL la-a-nu
+P225229.39	x KUŠ₃ ru-ṭu GID₂ 01 KUŠ₃ ru-ṭu DAGAL SAG.DU
+P225229.40	x KUŠ₃ ru-ṭu ša NU qa-ba-si-e
+P225229.41	x KUŠ₃ GIR₃.PAD.DU GID₂ 01 KUŠ₃ GIR₃.PAD.DU GABA a-di SAG.DU-ša₂
+P225229.42	x x x x GID₂ 01 KUŠ₃ 02 pu-uš-ki ku-bur la-a-nu
+P225229.43	x x x x GID₂ ru-ṭu pu-uš-ku DAGAL ša 01 a-hu
+P225229.44	x x x x+x ša 01-te ku-lil-te PAB 15 KUŠ₃ 02 ku-lil-a-te
+P225229.45	PAB an-ni-i ša E₂-{GIŠ}-NA₂
+
+# text P225230 (15 lines)
+P225230.1	01 {GIŠ}-GIGIR SUMUN ša {LU₂}-IGI.DUB x x x URUDU-MEŠ
+P225230.2	05 {GIŠ}-GIGIR x x URUDU-ME
+P225230.3	ša {URU}-kal₃-zi {URU}-arba-il₃
+P225230.4	01 {GIŠ}-:. ša x x-ta-ni
+P225230.5	01 {GIŠ}-:. tap-ši-e URUDU
+P225230.6	PAB 08 {GIŠ}-GIGIR tap-ši-e a-ri-tu₂ URUDU
+P225230.8	01 {GIŠ}-GIGIR na-gal-me-su
+P225230.9	ša {URU}-kal-ha
+P225230.10	01 {GIŠ}-GID₂ gi-za-tu₂ x-MEŠ
+P225230.11	{KUŠ}-x+x x x x x
+P225230.12	03 {GIŠ}-GID₂ x x x x x
+P225230.13	01-te {GIŠ}-mu-x+x x x x
+P225230.14	01 {GIŠ}-x x x x x x x
+P225230.15	01 GIBIL-MEŠ na x am me x+x x
+P225230.16	01 {GIŠ}-GIGIR SUMUN na-gal-me-su
+
+# text P225231 (18 lines)
+P225231.3	KUR-ME ku-din x
+P225231.5	03-me x 25 x
+P225231.6	02-me x x x
+P225231.7	01-me 10 x x x
+P225231.8	02-me x 22
+P225231.9	01-me 12
+P225231.10	01-me 12 x 04
+P225231.11	02-me x x 25
+P225231.12	x x x x 02-me 80
+P225231.13	x x x x
+P225231.14	x x x x 01-lim 09-me
+P225231.15	x x x x
+P225231.16	02
+P225231.17	02
+P225231.18	10 01 x x
+P225231.21	PAB 02-lim 02-me 05 KUR-MEŠ/
+P225231.22	01-me 77 ku-din
+P225231.23	PAB-ma 02-lim 03-me 82
+
+# text P225232 (101 lines)
+P225232.3	{LU₂}-GAL-u₂-rat-MEŠ ša {LU₂}-GAL-GAL-MEŠ
+P225232.4	{1}-15-BAD₃ ŠU {1}-pa-qi-hi
+P225232.5	{1}-10-AD-PAB ŠU {1}-{ITI}-AB-a.a
+P225232.6	{1}-iz-bu ŠU {1}-AD-GIŠ
+P225232.7	{1}-še-lu-bu ŠU {1}-30-PAB-MEŠ
+P225232.8	{1}-hal-di-DINGIR-a.a ŠU {1}-U.GUR-MAN-PAB
+P225232.9	{1}-GIR₃.2-{d}-UTU ŠU {1}-{URU}-kal-hu-a.a
+P225232.10	{1}-ba-la-su ŠU {1}-PAB-DINGIR-a.a
+P225232.11	{1}-PAB-ši-na ŠU {1}-da-da-a
+P225232.12	{1}-{d}-UTU-rem₂-a-ni ŠU {1}-MAN-lu-da₃-ri
+P225232.13	{1}-{d}-PA-A-AŠ ŠU {1}-bi-bi-a
+P225232.14	{1}-rem₂-mu-te ŠU {1}-hur-ma-ku
+P225232.15	{1}-aš-šur-MU-PAB ŠU {1}-sa-si-i
+P225232.16	{1}-{d}-UTU-DINGIR-a.a ŠU {1}-30-I
+P225232.17	{1}-{d}-UTU-hi-ṭi ŠU {1}-PAB-u-qur
+P225232.18	{1}-{d}-NU-im-me ŠU {1}-EN-KASKAL-KUR-u-a
+P225232.19	{1}-si-si-i ŠU {1}-EN-BAD₃
+P225232.20	PAB 14
+P225232.22	{1}-aš-šur-LAL-a-ni ŠU {1}-ha-x-x-i
+P225232.23	{1}-i-lu-ma ŠU {1}-EN-KALAG-an
+P225232.24	{1}-ṣi-iu-u ŠU {1}-gu-u-a
+P225232.25	{1}-a-tar-šu-ki {1}-AD-di-ki-ri
+P225232.26	{1}-ṣil-EN-i-sa-na {1}-kur-DINGIR-a.a
+P225232.28	{1}-{d}-EN-KUR-DIB {1}-aš-šur-MU-LAL-a-ni
+P225232.29	{1}-x-KALAG-an {1}-man-nu-GIM-AD
+P225232.30	{1}-x x-PAB-MEŠ {1}-{d}-UTU-I
+P225232.31	{1}-sa-al-ti-DINGIR {1}-{d}-PA-tak-lak
+P225232.32	{1}-{d}-UTU-DU₃-PAB-MEŠ {1}-na-ni-i
+P225232.33	PAB 10 ŠU {1}-MAN-IGI.LAL-a-ni
+P225232.35	{1}-mah-di-e {1}-ia-ta-ra
+P225232.36	{1}-kal-bu {1}-ha-ša₂-na
+P225232.37	{1}-10-im-me {1}-ka-bar-ra
+P225232.38	{1}-a-tar-ba-a-di {1}-ṣi-id-qa-a.a
+P225232.39	{1}-DINGIR-da-la-a PAB 10 ŠU {1}-{d}-KU-MAN-PAB
+P225232.41	{1}-ṣa-la-a.a {1}-a-me-ni-DINGIR
+P225232.42	{1}-{d}-PA-PAB-MEŠ-šal-lim {1}-PAB-di-ki-ri
+P225232.43	{1}-ZALAG₂-ia-pa-a {1}-kab-ti-DINGIR
+P225232.44	{1}-{d}-a.a-ṭu-ri PAB 07 KUR/kal-da-a.a
+P225232.46	{1}-ib-ba-da-la-a {1}-da-la-PAB
+P225232.47	{1}-ia-u-ga-a {1}-a-tam-ru
+P225232.48	{1}-PAB-id-ri {1}-ab-di-mil-ku
+P225232.49	{1}-EN-BAD₃ {1}-na-ar-me-na-a
+P225232.50	{1}-gab-bi-e {1}-sa-ma-a
+P225232.51	{1}-PAB-id-ri {1}-ba-hi-e
+P225232.52	{1}-PAB-i-u₂ PAB 13 {URU}-sa-mir-ni
+P225232.53	ŠU {1}-{d}-PA-U-GIN-in
+P225232.55	{1}-ba-ri-ki {1}-iz-bu-GIŠ
+P225232.56	{1}-SU-DINGIR {1}-zi-zi-i
+P225232.57	PAB 04 0 ŠU {1}-tak₃-lak-ana-EN
+P225232.61	{1}-{d}-PA-šar-hi-DINGIR-MEŠ {1}-U.GUR-MAN-PAB
+P225232.62	{1}-DI-mu-EN-la-aš₂-me {1}-30-PAB-ir
+P225232.63	PAB 04 ŠU {1}-a-da-a
+P225232.65	{1}-{d}-IGI.DU-KAM {1}-aš-šur-U-GIN
+P225232.66	PAB 02 ŠU {1}-{d}-MAŠ.MAŠ-MAN-a-ni
+P225232.68	ma-a-su
+P225232.70	{1}-ma-lu-tu ŠU {1}-ṣal-mu-PAB-MEŠ
+P225232.71	{1}-bal-nam-he ŠU {1}-EN-NUN.ME-DINGIR-MEŠ
+P225232.72	{1}-na-hi-ru ŠU {1}-PAB-la-ra-me
+P225232.73	{1}-10-hat-ti ŠU {1}-gab-ba-ru
+P225232.74	{1}-a-tar-ra-hi-ni ŠU {1}-{d}-UTU-PAB-PAB
+P225232.75	{1}-mil-ki-ia-ta-a ŠU {1}-sa-al-ti-DINGIR
+P225232.76	{1}-a-ba-a ŠU {1}-mu-DI-aš-šur
+P225232.77	{1}-PAB-šu ŠU {1}-10-PAB-AŠ
+P225232.78	{1}-{d}-IM-šal-me ŠU {1}-30-BAD₃-PAB
+P225232.79	{1}-{URU}-de-ra-a.a ŠU {1}-za-za-ku
+P225232.80	{1}-mu-DI-DINGIR ŠU {1}-ŠU.2-DINGIR-gab-bu
+P225232.81	{1}-TI.LA-IGI.LAL ŠU {1}-be₂-su-nu
+P225232.82	{1}-{d}-UTU-DU₃ ŠU {1}-{d}-a.a-ra-mu
+P225232.83	{1}-aš-šur-iq-bi IGI ŠU {1}-{d}-PA-SU
+P225232.84	{1}-aš-šur-še-zib-a-ni ŠU {1}-KA₂.DINGIR-a.a
+P225232.85	{1}-GIN-e-pu-uš-DINGIR ŠU {1}-30-GIN-PAB
+P225232.86	{1}-30-PAB-AŠ ŠU {1}-{d}-UTU-DINGIR-a.a
+P225232.87	{1}-SU-DINGIR-MEŠ ŠU {1}-EN-PAB-MEŠ
+P225232.88	{1}-U.GUR-DINGIR-a.a ŠU {1}-{d}-PA-MU-PAB
+P225232.89	{1}-PAB-SIG ŠU KA₂.DINGIR-a.a
+P225232.91	{1}-URI-a.a ŠU {1}-aš-šur-rem₂-a-ni
+P225232.92	{1}-sa-si-i ŠU {1}-{d}-PA-EN-MU-MEŠ
+P225232.93	{1}-{d}-UTU-DINGIR-a.a ŠU {1}-{d}-UTU-BA-ša₂
+P225232.94	{1}-a-tam-ru ŠU {1}-{d}-MAŠ-AD-PAB
+P225232.95	{1}-DUG₃.GA-na-a.a ŠU {1}-SUHUŠ-KASKAL
+P225232.96	{1}-si-lim-{d}-IM ŠU {1}-aš-šur-PAB-ir
+P225232.97	{1}-lu-TI.LA ŠU {1}-DUG₃-IM-aš-šur
+P225232.98	{1}-{d}-ŠEŠ.GAL-IGI.LAL ŠU {1}-i-iš-me-DINGIR
+P225232.100	{1}-ku-da-a.a {1}-SUHUŠ-U.GUR
+P225232.101	{1}-aš-šur-DU₃-PAB-MEŠ {1}-man-nu-GIM-aš-šur
+P225232.102	{1}-kur-ʾe-e-APIN-eš {1}-SUHUŠ-15
+P225232.103	PAB 06 ŠU {1}-{d}-UTU-tak₃-lak
+P225232.105	{1}-GIN-i {1}-{d}-KU-A-PAB
+P225232.106	{1}-U.GUR-at-ka-la {1}-PAB-la-maš-ši
+P225232.107	{1}-aš-šur-PAB-ir {1}-EN-iq-bi
+P225232.108	{1}-man-nu-SUM-na-PAB-MEŠ PAB 07 ŠU {1}-MAN-IGI-a-ni
+P225232.110	{1}-kal-da-a.a {1}-hi-da-ta-a-nu
+P225232.111	{1}-ha-bu-su {1}-pu-u-lu
+P225232.112	{1}-ka-ki-i {1}-aš-šur-I
+P225232.113	{1}-ba-hi-i {1}-PAB-la-mur
+P225232.114	{1}-ṣil-EN-{URU}-tu₂-e {1}-{d}-UTU-DU₃
+P225232.115	PAB 10 ŠU {1}-GIR₃.2-aš-šur
+P225232.117	{1}-man-nu-GIM-PAB-MEŠ {1}-da-ku-hu-PAB-MEŠ-SU
+P225232.118	{1}-AD-SU {1}-A-PAB {1}-EN-BA-ša₂-a-ni
+P225232.119	PAB 05 ŠU {1}-aš-šur-MAN-PAB
+P225232.121	PAB
+
+# text P225233 (61 lines)
+P225233.4	x x+x u₂ x x
+P225233.5	{1}-SU-DINGIR 0
+P225233.6	{1}-zi-zi-i 0
+P225233.7	{1}-SUHUŠ-{d}-x
+P225233.8	PAB 04 {1}-U.GUR-SUM-na
+P225233.10	{1}-aš-šur-KUR-LAL
+P225233.11	{1}-x-x+x-a-x
+P225233.12	x x x x x x x
+P225233.13	{1}-x-x-la-mur
+P225233.14	{1}-{d}-EN-BAD₃
+P225233.15	{1}-U.GUR-MAN-PAB
+P225233.16	x x-ME SU
+P225233.17	{1}-{d}-x-PAB-ir
+P225233.18	{1}-x-qa-tar
+P225233.19	PAB 09 {1}-aš-šur-EN-LAL
+P225233.21	{1}-x-x-PAB
+P225233.22	x x x+x
+P225233.23	x x-da-ru
+P225233.24	x x-x x
+P225233.25	{1}-x-EN-DINGIR-MEŠ
+P225233.26	x x-u₂-pa-qa
+P225233.27	PAB 06 {1}-{d}-MAŠ-PAB-ir
+P225233.30	x {LU₂}-šak-nu-te
+P225233.31	x x x-te
+P225233.35	{LU₂}-GAL-u₂-rat
+P225233.37	PAB {1}-aš-šur-MAN-PAB
+P225233.40	PAB {LU₂}-ERIM-MEŠ
+P225233.41	ša {1}-U.GUR-MAN-PAB
+P225233.43	{1}-rem₂-tu₂ x
+P225233.44	{LU₂}-GAL-u₂-rat
+P225233.45	PAB {1}-KA₂.DINGIR-a.a
+P225233.47	{1}-15-MU-BA-ša₂ GAL-u₂-rat
+P225233.48	PAB {LU₂}-ERIM-MEŠ
+P225233.49	ša {1}-30-I
+P225233.51	{1}-U.GUR-si
+P225233.52	{LU₂}-GAL-u₂-rat
+P225233.53	PAB {1}-EN-BAD₃
+P225233.58	x x x+x
+P225233.59	{1}-kur-ʾe-APIN-eš
+P225233.60	{1}-U.GUR-MAN-PAB
+P225233.61	PAB 04 {1}-x x+x-a.a
+P225233.62	ina {URU}-x-x+x-u-a
+P225233.64	{1}-30-PAB-AŠ
+P225233.65	{LU₂}-GAL-u₂-rat
+P225233.66	x {1}-ARAD-15
+P225233.67	{1}-{d}-x-šal-lim-PAB-MEŠ
+P225233.68	{1}-x-du
+P225233.69	{1}-x+x-x-AŠ la qur-bu
+P225233.70	{1}-x+x-SIG₅
+P225233.72	PAB 06 {1}-{d}-UTU-DINGIR-a.a
+P225233.74	{1}-U.GUR-DINGIR-a.a
+P225233.75	{LU₂}-GAL-u₂-rat
+P225233.76	{1}-EN-kab-ti-DINGIR-MEŠ-ni
+P225233.77	PAB 02 {1}-{d}-PA-MU-PAB
+P225233.82	x x x+x x x
+P225233.83	PAB x 05 {1}-x x x x
+P225233.85	{1}-{d}-MAŠ-KI-a x x
+P225233.86	{1}-x x x x x x x
+P225233.87	{1}-SUHUŠ-{d}-UTU x+x x x
+P225233.88	x x x x x x
+P225233.90	PAB 06 {1}-na-ṣib-DINGIR
+

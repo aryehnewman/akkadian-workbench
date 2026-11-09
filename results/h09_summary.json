@@ -1,0 +1,50 @@
+{
+ "lines": 4054,
+ "texts": 310,
+ "flags": {
+  "ok": 2157,
+  "uncertain": 156,
+  "damaged": 1741
+ },
+ "tiers": {
+  "A": 600,
+  "C": 1897,
+  "B": 1557
+ },
+ "nmt_outputs_without_letters": 74,
+ "nmt_vs_model_chrf_mean_on_ok_lines": 45.86778091660167,
+ "nmt_vs_model_chrf_below_30_on_ok_lines": 786,
+ "ok_lines": 2157,
+ "self_consistency": {
+  "distinct_repeated_lines": 42,
+  "lines": 163,
+  "model_modal_share": 0.9079754601226994
+ },
+ "formula_opening_correct": {
+  "witness": {
+   "n": 556,
+   "model": 556,
+   "nmt": 556
+  },
+  "seal": {
+   "n": 28,
+   "model": 28,
+   "nmt": 15
+  },
+  "fingernail": {
+   "n": 52,
+   "model": 52,
+   "nmt": 52
+  },
+  "month": {
+   "n": 70,
+   "model": 68,
+   "nmt": 70
+  }
+ },
+ "syllabic_witness_names": {
+  "n": 50,
+  "model_faithful": 45,
+  "nmt_faithful": 30
+ }
+}

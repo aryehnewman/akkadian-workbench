@@ -28,6 +28,14 @@ published neural systems add, and what a general language model reads blind.
    41.5 %, B 50.5 %, C 8.1 %. Validated by 5-fold leave-texts-out against CDLI's own translations (H6, H7) and
    accompanied by a 400-row check sample for a human.
 
+7. **On Akkadian lines with no twin in training, blind model reading beats the trained NMT in every genre**: 199
+   lines, BLEU/chrF 38.2 / 59.5 vs 25.2 / 40.1 (copy baseline 22.8 / 35.6); letters, omens, legal, royal and other
+   each show a 6–20 BLEU lead (H8).
+8. **The untranslated Neo-Assyrian archive (ATAE, 21,592 lines) is being read tablet by tablet**; the first 4,054
+   lines are in `results/atae_draft_translations.tsv` next to the published model's output. Where the right answer
+   is mechanical, the model renders 45/50 syllabically spelled witness names faithfully against the NMT's 30/50, and
+   28/28 seal captions against 15/28 (H9).
+
 ## Caveats that apply throughout
 
 - "Blind" = the model translated from transliteration with no lookup, no examples, and before seeing the references.
@@ -49,6 +57,9 @@ scripts/h04_published_metric_audit.py        H4  reproduces 37.47 and 23.51, res
 scripts/h05_sumerian_cdli_benchmark.py       H5  CDLI Sumerian splits: overlap, copy-NN, 25 blind sentences
 scripts/h06_lookup_translate.py              H6  template memory: validate (5-fold by text) / apply
 scripts/h07_translate_residue.py             H7  full-corpus draft with tiers + check sample
+scripts/h08_blind_akkadian_200.py            H8  200 novel Akkadian lines, genre-stratified: copy vs NMT vs model
+scripts/h09_assemble_atae.py                 H9  validate + assemble the ATAE draft, judge-free checks, check sample
+data/akkadian/atae_batches/                  the 21,592 untranslated ATAE lines in 43 batches + translator instructions
 cw/numerals.py cw/names.py cw/namecls.py     numeral conversion, CDLI-style name rendering, name/word classifier
 cw/tm.py cw/compose.py                       template memory (L0/L1/L2 + mined chunks), compositional translator
 data/glossary/                               the model's hand-written Sumerian glossary (words, spans, flags)

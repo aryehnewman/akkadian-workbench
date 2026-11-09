@@ -1,0 +1,434 @@
+# text P514183 (13 lines)
+P514183.2	1-ME 48 MA 13
+P514183.3	GIN.MEŠ
+P514183.5	78 MA 12 GIN₂ x x x
+P514183.6	10 1/2 MA 1 GIN₂ ig-ri A-KUR
+P514183.7	7 MA 35 GIN₂ x-x x x
+P514183.8	11 UDU ša E₂ x x
+P514183.10	22 MA
+P514183.11	nu-sa-hi
+P514183.14	1-ME 76 MA 13 GIN₂
+P514183.15	za-ku-u ina E₂-ŠU.2
+P514183.17	KU₃.BABBAR a-di ru-be₂-šu₂ e-rab
+P514183.18	an-na-ka bi-lat ša₂
+P514183.19	ut-ta-ri
+
+# text P514184 (5 lines)
+P514184.3	x x x x-x x x
+P514184.4	x x ŠU.2 x x x
+P514184.5	x x {m}-ha-bil₂-GIN
+P514184.6	nu-sa-hi-šu₂ da-x x
+P514184.7	x x SIG₅ x x x
+
+# text P514185 (9 lines)
+P514185.2	4 1/2 MA {m}-BAD₃-aš-šur
+P514185.3	30 GIN₂ NAGAR-GIGIR
+P514185.4	1/2 MA 8 {m}-aš-šur-SUHUŠ-ia₂-GIN
+P514185.5	1 MA {m}-x x x
+P514185.6	2 MA {m}-x x x
+P514185.7	1 1/2 MA x {m}-mu-DI-{d}-ŠU₂
+P514185.8	17 GIN₂ {m}-TE-a-a
+P514185.10	PAP te-lit
+P514185.11	ha-di-li
+
+# text P514186 (10 lines)
+P514186.2	8 MA 12 GIN₂ E₂-ŠU.2
+P514186.3	x MA 30 GIN₂ KUR-u
+P514186.4	x+7 GIN₂ {m}-mu-še-zib-aš-šur EN-KASKAL
+P514186.5	x MA 2 GIN₂ LU₂.HUN.GA₂
+P514186.6	17 MA 18 GIN₂ ku-zip-pi
+P514186.7	KI.TA.MEŠ a-nu-tu₂ AŠGAB KEŠDA
+P514186.8	nap-ṭu ma-ha-te gab-bu
+P514186.9	MUN ru-qu-tu₂
+P514186.13	4 MA ...
+P514186.14	1+x ...
+
+# text P514187 (8 lines)
+P514187.2	KU₃.BABBAR ša KUŠ.duh-ši-i
+P514187.3	12 12 x GIN₂ A {m}-PAP-PAP
+P514187.4	11 GIN₂ {m}-har-be-A-PAP
+P514187.5	2 GIN₂ {m}-:.-ma
+P514187.6	11 GIN₂ 3-su 12
+P514187.7	{m}-A-i
+P514187.9	2 4 GIN₂ {m}-{d}-ŠU₂-MAN-PAP
+P514187.11	ha-tu₂-nu ša₂ {m}-TUKUL-tu₂-aš-šur
+
+# text P514188 (9 lines)
+P514188.2	... KUŠ.duh-ši-i GAL-50
+P514188.3	... LU₂.GAL-AZLAG
+P514188.4	... {m}-{d}-PA-NUMUN-AŠ LU₂.3-šu₂
+P514188.6	... 18 KUŠ.duh-ši-i
+P514188.7	... TA ŠA₃-bi 18 GIN₂.MEŠ
+P514188.8	... 1 1/2 MA.NA KU₃.BABBAR
+P514188.9	... GIN₂ KU₃.BABBAR ša₂ bit₂-ŠU.2
+P514188.10	... x x ina UGU-hi NA₄
+P514188.11	... x x x
+
+# text P514189 (27 lines)
+P514189.2	3 GIN₂ mu-ṣur-tu₂ ŠU.2 {f}-GEŠTIN-te
+P514189.3	1 GIN₂ {m}-man-ki-15 KUR.GAR
+P514189.4	6 GIN₂ {m}-qi₂-bit-aš-šur ŠU.2 {m}-DINGIR-ZU-PAP
+P514189.5	30 GIN₂ {m}-IGI-aš-šur-IGI A {m}-bu-u-a
+P514189.6	30 GIN₂ {m}-{d}-PA-NUMUN-AŠ A {m}-E-aš-šur
+P514189.7	12 1/2 GIN₂ {m}-sa-si-i A {m}-a-hu-lam
+P514189.8	1 GIN₂ {m}-da-di-ia ša₂-U.SAG.ME-šu₂
+P514189.9	6 GIN₂ {m}-AD-DUG₃.GA NU.GIŠ
+P514189.10	6 GIN₂ {m}-aš-šur-rem₂-a-ni A {m}-{d}-PA-mu-SIG
+P514189.11	2 1/2 GIN₂ {m}-qi₂-bit-aš-šur ŠU.2 {m}-GISKIM-a-a
+P514189.12	1/2 MA 9 1/2 {m}-{d}-PA-SIG A {m}-DILI-GIŠ
+P514189.13	3 1/2 GIN₂ {m}-rem₂-a-ni-10 SIMUG
+P514189.14	1 MA 8 GIN₂ {m}-SU-aš-šur A {m}-bu-u-a
+P514189.15	6 GIN₂ {m}-ki-ṣir-{d}-PA NI.GAB
+P514189.16	3 1/2 GIN₂ 12 {m}-ZAG-ia₂ ša₂ E₂ {m}-aš-šur-KALAG-in
+P514189.17	12 1/2 GIN₂ {m}-{d}-PA-SU ha-za-nu
+P514189.18	ŠU.2 {m}-ša₂-la-maš-e
+P514189.19	1 1/4 {m}-{d}-PA-LAL-a-ni A.BA
+P514189.20	1/2 GIN₂ {m}-ki-ṣir-{d}-PA IGI E₂ KUR.GAL
+P514189.24	1 MA 3 GIN₂ {m}-MU-u-se-zib
+P514189.25	ša₂ E₂ {m}-mu-še-zib-aš-šur
+P514189.26	12 GIN₂ {f}-A-ša₂-a-a
+P514189.27	ina E₂ A {m}-na-din
+P514189.28	4 1/2 GIN₂ {m}-ARAD-PAP.MEŠ-šu₂ IGI E₂-za-ba-ba
+P514189.29	12 1/2 GIN₂ {m}-{d}-PA-LAL-a-ni EN-KASKAL
+P514189.30	17 GIN₂ {m}-sin-qi-aš-šur KUR.GAR
+P514189.32	PAP 7 MA 12 GIN₂
+
+# text P514190 (11 lines)
+P514190.2	6 GIN₂ {m}-aš-šur-SAG-iš
+P514190.3	A {m}-GIR₃.2-aš-šur
+P514190.4	3 GIN₂ {f}-A-ša₂-a-a mu-ṣur
+P514190.5	2 ANŠE {m}-SU-aš-šur
+P514190.6	A {m}-bu-u-a
+P514190.7	2 ANŠE {m}-man-nu-ki-15
+P514190.9	2 ANŠE 5-BAN₂ {m}-ki-ṣir-i
+P514190.10	1 ANŠE 1-BAN₂ {m}-di-di-i
+P514190.11	PAP-šu₂ ša₂ {m}-IM-15
+P514190.12	2 ANŠE {m}-ur-du-te
+P514190.13	3 GIN₂ {m}-ARAD-{d}-PA ša₂ E₂ ha-za-nu
+
+# text P514191 (13 lines)
+P514191.2	6 GIN₂ {f}-mu-ṣur-i-tu₂
+P514191.3	ina E₂ {m}-SUHUŠ-u-te
+P514191.4	2 ANŠE 5-BAN₂ 5 {m}-PAP-u-a-SU
+P514191.5	A {m}-aš-šur-BAD₃
+P514191.6	5 GIN₂ {m}-ARAD-{d}-PA
+P514191.7	ša₂ E₂ ha-za-ni
+P514191.9	1 GIN₂ {m}-x x x
+P514191.10	5 GIN₂ {m}-x x x
+P514191.12	6 GIN₂ {f}-x x x
+P514191.13	ina IGI E₂ {m}-mu-GIN-aš-šur
+P514191.14	3 GIN₂ {f}-NIN.LIL₂-ha-mat
+P514191.15	3 GIN₂ {f}-mu-ṣur-i-tu₂
+P514191.16	ina ŠU.2 {f}-GEŠTIN-tu₂
+
+# text P514192 (10 lines)
+P514192.2	x 1/2 GIN₂ {f}-arba-il₃-ha-mat MI₂-šu₂ ša₂ {m}-x x x
+P514192.3	x 1/2 GIN₂ {f}-A-ša₂-a ina E₂ {m}-na-din
+P514192.4	x MA {m}-SU-aš-šur A {m}-bu-u-a
+P514192.5	x x {m}-SU-aš-šur A {m}-{d}-x x x
+P514192.8	12 GIN₂ TA x x x
+P514192.9	1 MA 2 GIN₂ {m}-x x x
+P514192.10	2 ANŠE 5-BAN₂ 5 qa {m}-x x x
+P514192.11	35 GIN₂ TA x x x
+P514192.12	6 1/2 GIN₂ {m}-ARAD-{d}-PA
+P514192.13	1 MA 3 GIN₂ he-ṭu
+
+# text P514193 (9 lines)
+P514193.3	4+x ...
+P514193.4	5+x ...
+P514193.5	ša x x x x x-ti
+P514193.6	5 1/2 GIN₂ 1 x 1/4 {m}-šur-ši-i
+P514193.7	ša ki-i {m}-A-i ina URU.NINA
+P514193.8	malₓ(MIL)-u-ni
+P514193.9	2 GIN₂ 1 x 1/4 {m}-{d}-PA-mu-SIG
+P514193.10	NIG₂.KA₉.MEŠ ša kum
+P514193.11	x.MEŠ ša₂ KUŠ.duh-ši-i
+
+# text P514194 (3 lines)
+P514194.6	x x {m}-BAD₃-aš-šur
+P514194.7	x MA x GIN₂ he-ṭu
+P514194.8	x MA x GIN₂ la he-ṭu
+
+# text P514195 (4 lines)
+P514195.2	3 GIN₂ {m}-E-aš-šur
+P514195.3	A {m}-MU-{d}-PA
+P514195.4	2 1/2 GIN₂ {m}-qi₂-bit-aš-šur
+P514195.5	ŠU.2 {m}-tuk-ta-a-a
+
+# text P514196 (4 lines)
+P514196.2	9 GIN₂ KU₃.BABBAR
+P514196.3	2 gul-IGI.2.MEŠ
+P514196.4	ina IGI {m}-ki-ṣir-aš-šur
+P514196.5	GAL-50
+
+# text P514197 (2 lines)
+P514197.2	1 MA {m}-{d}-ŠU₂-KAM-eš
+P514197.3	10 GIN₂ {m}-{d}-PA-TI
+
+# text P514198 (2 lines)
+P514198.2	x+6 MA NA₄.ZALAG
+P514198.3	{m}-{d}-PA-TI EN-KASKAL
+
+# text P514199 (1 lines)
+P514199.2	{m}-{d}-PA-SU
+
+# text P514200 (2 lines)
+P514200.3	9 ...
+P514200.4	3 ...
+
+# text P514201 (18 lines)
+P514201.3	1 1/2 MA.NA {f}-x x x x
+P514201.4	2 MA.NA {f}-x-x x x x
+P514201.5	1 MA.NA {f}-x-x x x x
+P514201.6	1/2 MA.NA ša {m}-suk-a-a
+P514201.7	1 MA.NA {f}-DINGIR-sa-a-mur
+P514201.8	30 GIN₂.MEŠ {f}-E-zib-te
+P514201.9	15 GIN₂ {f}-GEME₂-{d}-NIN.GAL
+P514201.10	9 GIN₂ ša {m}-ARAD-{d}-al-la-te
+P514201.11	2 TUG₂.dap₂-sa-a-te GIŠ.GU.ZA ki-i 10 GIN₂ KU₃.BABBAR
+P514201.12	2 GIN₂ ša GIŠ.BANŠUR GIŠ.GU.ZA GIŠ.ma-ak-su-te
+P514201.13	1/2 MA.NA {m}-ha-am-ba-nu MI₂-šu₂
+P514201.14	x MA.NA {f}-man-nu-ki-AMA
+P514201.15	x MA.NA {m}-par-ši-du AMA-šu₂ NIN-su
+P514201.16	x MA.NA {f}-{d}-gu-la-KUR-u-ni
+P514201.17	x MA.NA {f}-sa-ar-ha-a.a
+P514201.18	x x x ša GIŠ.NA₂
+P514201.19	x x x ša GEŠTIN ša ANŠE.gam-mal.MEŠ
+P514201.20	x x x x x x-di {m}-{d}-x x
+
+# text P514202 (13 lines)
+P514202.2	NA₄.URUDU
+P514202.3	NA₄.hal-tu₂ 3 GAL₄.LA
+P514202.4	NA₄.AN.ZAH.BABBAR
+P514202.5	NA₄.MUŠ AN.ZAH
+P514202.6	NA₄.AN.ZAH.BABBAR
+P514202.8	NA₄.PEŠ₄.ANŠE
+P514202.9	NA₄.mu-ṣa
+P514202.11	2 NA₄.ŠUBA
+P514202.12	2 NA₄.GIŠ.NU₁₁.GAL
+P514202.13	3 NA₄.KUR-nu DIB
+P514202.14	NA₄.BABBAR.DILI
+P514202.15	NA₄.DUR₂.MI.NA
+P514202.17	NA₄.pa-ru-tu₂
+
+# text P514203 (21 lines)
+P514203.2	2 NA₄.ŠUBA
+P514203.3	2 NA₄.GIŠ.NU₁₁.GAL
+P514203.4	NA₄.MUŠ SA₅
+P514203.5	NA₄.MUŠ BABBAR
+P514203.6	NA₄.BABBAR.DILI
+P514203.7	NA₄.ZA.GIN₃ KUR-nu DIB
+P514203.8	NA₄.ZA.GIN₃ mu-ṣa
+P514203.9	2 NA₄.PA.MEŠ
+P514203.10	NA₄.PEŠ₄.ANŠE
+P514203.11	NA₄.ni-bu
+P514203.12	NA₄.ZALAG
+P514203.14	NA₄.x x-x
+P514203.15	NA₄.x x
+P514203.16	NA₄.x x-x
+P514203.17	NA₄.MIN.BAN₃.DA
+P514203.18	NA₄.MIN.BAN₃.DA
+P514203.19	NA₄.x x BABBAR
+P514203.20	NA₄.x x ni-bi
+P514203.21	NA₄.x x {d}-LAMMA
+P514203.22	NA₄.x x GE₆
+P514203.23	NA₄.x x GAL₄.LA
+
+# text P514206 (13 lines)
+P514206.2	4 3-su GIN₂ KU₃.BABBAR
+P514206.3	ša {m}-x x x
+P514206.4	ina IGI {m}-x x-mu-x
+P514206.5	DUMU {m}-x-x-{d}-AMAR.UTU
+P514206.6	ina {ITI}-ŠU i-dan
+P514206.8	šum-ma la i-din
+P514206.9	mi-lu₄-tu₂ ša₂ ITI
+P514206.11	i-rab-bi
+P514206.12	IGI {m}-pa-ba-ku
+P514206.13	IGI {m}-pu-ṭu-bi-ki-šu₂
+P514206.14	IGI {m}-DI-mu-u₂
+P514206.15	{ITI}-APIN UD-27-KAM
+P514206.16	lim-mu {m}-ša₂-{d}-PA-šu₂
+
+# text P514207 (11 lines)
+P514207.2	5 GIN₂ KU₃.BABBAR
+P514207.3	ša {m}-pu-qu-la-a-a
+P514207.4	ina IGI {f}-ta-mur-ta-šu₂
+P514207.5	{ITI}-GAN UD-4
+P514207.6	lim-mu {m}-{d}-PA-AŠ-PAP
+P514207.8	1 GIN₂-šu₂ GAL-bi
+P514207.10	IGI {m}-pu-ṭi-x-x
+P514207.11	IGI {m}-bi-bi-i
+P514207.12	IGI {m}-U.GUR-x-x
+P514207.13	IGI {m}-{d}-PA-x-x
+P514207.14	IGI {m}-bu-u-a
+
+# text P514208 (26 lines)
+P514208.3	5 GIN₂ KU₃.BABBAR
+P514208.4	ša {m}-za-ha-a
+P514208.5	ina IGI {m}-pu-ṭu-pa-te
+P514208.6	DUMU {m}-pu-ṭu-ha-bi-šu₂
+P514208.7	6-su ša₂ ITI-šu₂ GAL
+P514208.9	{ITI}-ŠE UD-13
+P514208.10	lim-mu {m}-aš-šur-gar-ZALAG₂
+P514208.12	{f}-šu₂-hi-din-ša₂ ina ša₂-par₂-te
+P514208.13	kam-mu-sa-at UŠ₂ ZAH₂ UGU EN-ša₂
+P514208.14	IGI {m}-zu-u-PAP
+P514208.15	IGI {m}-tab-la-a
+P514208.16	IGI {m}-hi-na-ha-rak
+P514208.18	IGI {m}-hur-a-zu-ri
+P514208.19	IGI {m}-ta-al-lu₄
+P514208.21	IGI {m}-pu-ṭu-da₃-ha
+P514208.24	NA₄.KIŠIB {m}-pu-ṭu-pa-te
+P514208.25	DUMU {m}-pu-ṭu-ha-bi-šu₂
+P514208.26	5 GIN₂ KU₃.BABBAR ša₂ {m}-za-ha-a
+P514208.28	ina IGI {m}-pu-ṭu-pa-te
+P514208.29	ina pu-u-hi i-ta-din
+P514208.34	IGI {m}-hi-na-ha-rak
+P514208.35	IGI {m}-hur-a-zu-ri
+P514208.37	IGI {m}-pa-qi-ru
+P514208.38	IGI {m}-pu-ṭe-e-ta-ha
+P514208.40	IGI {m}-x-x-aš-šur
+P514208.41	IGI {m}-ta-ba-a
+
+# text P514209 (8 lines)
+P514209.4	x x-x BU x x x x x x x
+P514209.5	x x-x-šu₂-u₂-te-ma x-x x x x
+P514209.6	man-nu ša ina UD GID₂ AN RU x-x x x x
+P514209.7	aš-šur {d}-ša₂-maš {d}-ŠU₂ {d}-za-ba-ba lu EN-de-ni-šu₂
+P514209.8	{ITI}-ZIZ₂ UD-27 lim-mu {m}-30-MAN-PAP
+P514209.9	IGI {m}-DI-mu-u₂ LU₂.NI.GAB
+P514209.10	IGI {m}-KAM-eš-{d}-UTU A {m}-x x x
+P514209.11	IGI {m}-x-x x x A {m}-x x x
+
+# text P514210 (8 lines)
+P514210.2	1-ME ŠE.BAR.MEŠ ma-di-du ina GIŠ.BAN₂ ša₂ x qa
+P514210.3	ina qa URUDU a-ṣu-du ša LUGAL
+P514210.4	ša {ITI}-GAN₂ ša it-ta-din-u-ni
+P514210.5	ina IGI {m}-la-tu-ra-man-ni-aš-šur ina UGU ṭup-pa-te
+P514210.6	la-bi-ra-te
+P514210.7	x x AD KI x x x x x
+P514210.11	... GAL
+P514210.12	{ITI}-x UD-x-KAM lim-me {m}-10-rem₂-a-ni
+
+# text P514211 (12 lines)
+P514211.2	NA₄.KIŠIB {m}-EN-rem₂-a-ni
+P514211.3	EN DUMU.MI₂-su ta-da-a-ni
+P514211.7	{f}-kur-il₃-i-tu DUMU.MI₂-su
+P514211.8	ša {m}-EN-rem₂-a-ni
+P514211.9	u₂-piš-ma {m}-pu-ṭu-bi-šu₂
+P514211.10	ina ŠA₃-bi 10 GIN₂ KU₃.BABBAR TA IGI
+P514211.11	{m}-EN-rem₂-a-ni il-qe
+P514211.16	{m}-x x-aš-šur ur-ki-i
+P514211.17	ša₂ MI₂-su
+P514211.18	IGI {m}-A-a-GUR A.BA
+P514211.20	PN 1 MA.NA 1 GIN₂ KU₃.BABBAR
+P514211.21	a-na {m}-x-x-a-a SUM-an
+
+# text P514212 (11 lines)
+P514212.3	4 1/2 GIN₂ 5-su KU₃.BABBAR
+P514212.4	ša {m}-ta-pi-x x
+P514212.5	ina IGI {m}-hu-ru-x-x-x
+P514212.6	ina 5-su ša₂ ITI-šu₂ GAL
+P514212.11	IGI {m}-ha-x x x
+P514212.12	IGI {m}-pu-ṭi-x x
+P514212.13	IGI {m}-ha-ah-pi
+P514212.14	IGI {m}-hu-pu-na-pa
+P514212.21	ina 5-su ša₂ ITI-šu₂
+P514212.22	i-rab-bi
+P514212.23	{ITI}-x UD-24-KAM₂
+
+# text P514213 (7 lines)
+P514213.2	2 1/2 GIN₂ KU₃.BABBAR
+P514213.3	ša {m}-šum₂-mu-{d}-PA
+P514213.4	ina IGI {m}-pu-ṭu-šu₂
+P514213.5	a-na 4-tu₂-šu₂
+P514213.6	GAL-bi
+P514213.12	IGI {m}-pa-tu-tu-mi
+P514213.13	IGI {m}-ba-ma-a-a
+
+# text P514214 (8 lines)
+P514214.2	4 GIN₂.MEŠ KU₃.BABBAR
+P514214.4	ša {m}-AD-BAD₃
+P514214.5	ša {m}-ARAD-{d}-na-na-a
+P514214.6	ša {m}-PAP-u-a-SU
+P514214.7	ina IGI {m}-ki-ṣir-aš-šur
+P514214.8	A {m}-ARAD-{d}-PA mu-ṣur
+P514214.9	ša TA URU TA aš-šur.KI
+P514214.10	ih-li-ha-ni
+
+# text P514215 (5 lines)
+P514215.2	NA₄.KIŠIB {m}-pu-ṭu-ki-še de-e-nu
+P514215.3	ša₂ {m}-pu-ṭu-ki-še TA {f}-la-be₂-e
+P514215.4	TA {m}-pu-ṭu-pa-aš₂-te A {m}-aš-šur-BAD₃
+P514215.6	ina UGU {m}-sa-bu-te-i DUMU-šu₂
+P514215.7	x x KALAG x x x x x
+
+# text P514216 (14 lines)
+P514216.3	x x x-x ṣi x x x x x
+P514216.4	{m}-A-bu-u₂-x x x x
+P514216.5	a-na x x x-šu₂ it-ti-din
+P514216.6	{m}-su-ka-a-a {m}-ka-x x
+P514216.7	{m}-tu-a-a NIN-su-nu
+P514216.8	a-na a-hu-ze-te
+P514216.12	50 GIN₂.MEŠ x-qi KU₃.BABBAR
+P514216.13	x x x x ša GAR
+P514216.14	x x šum x x qar a ru
+P514216.15	x piš mu x-x gul lak
+P514216.16	x x x ap pa ra x
+P514216.17	x x x x x nu x x
+P514216.18	x x x x GAR x-x x
+P514216.19	x x x x x-x x x
+
+# text P514217 (5 lines)
+P514217.7	IGI {m}-A-di-DINGIR
+P514217.8	IGI {m}-kul-la₃-ta-aʾ
+P514217.9	IGI {m}-la-ba-a-a A {m}-id-x-x
+P514217.10	IGI {m}-PAP-la-bi-a A {m}-qi-x-x
+P514217.11	IGI {m}-GIR₃.2-aš-šur
+
+# text P514218 (7 lines)
+P514218.6	IGI {m}-x-ši-ni-ši
+P514218.7	IGI {m}-x x-x-par-ši
+P514218.8	IGI {m}-pa-tu-tu-me
+P514218.9	IGI {m}-ra-ši-DINGIR
+P514218.10	IGI {m}-DI-mu-u₂
+P514218.11	IGI {m}-ib-ni-EN
+P514218.12	IGI {m}-x-tu-x x
+
+# text P514219 (6 lines)
+P514219.4	... TE AD ṬU
+P514219.5	... x-x-niš-ša₂-a
+P514219.6	... x-x x KU A a-na
+P514219.7	... tim-tu it-ta-nu
+P514219.8	... x-x ZIB HI a-na-ku
+P514219.9	... la-aš₂-šu₂
+
+# text P514220 (11 lines)
+P514220.3	... IG ...
+P514220.4	... 1 MAR ...
+P514220.5	... x E ...
+P514220.6	... x-x BU ...
+P514220.7	... U₂ ...
+P514220.8	... U NU MAR ...
+P514220.9	... aš-šur A ...
+P514220.10	... U₂ ...
+P514220.11	... A E ...
+P514220.12	... x-x TA x-x ...
+P514220.13	... U₂ ...
+
+# text X152001 (14 lines)
+X152001.2	IM {m}-BAD₃-aš-šur
+X152001.3	a-na {m}-aš-šur-re-ṣu-u-a
+X152001.4	lu-u DI-mu ana PAP-ia
+X152001.5	ina UGU GEŠTIN ša₂ te-ri-iš-u-ni
+X152001.6	la ta-qa-bi ma-a ka-
+X152001.7	ni-ik ta-bi-ik
+X152001.9	UD-mu ša₂ ni-ib-zu
+X152001.11	an-ni-u ta-mar-u-ni
+X152001.12	šup-ra šum₂-mu GEŠTIN a-na mi₃-šil
+X152001.13	la-an-du-du a-na 1-en-iš KI.MIN
+X152001.14	la-din šum₂-mu DUG.ŠAB.MEŠ
+X152001.15	a-na E₂-KAR GAL₂-še
+X152001.16	šum₂-mu 1-ma šum₂-mu ina 1/2
+X152001.17	GEŠTIN DUG₃.GA šu-u
+

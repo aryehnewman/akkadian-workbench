@@ -1,0 +1,539 @@
+# text X660038 (46 lines)
+X660038.2	NA₄.KIŠIB {m}-ha-na-na
+X660038.3	A {m}-EN-KALAG-an EN A.ŠA₃ SUM-a-nu
+X660038.10	E₂ 1 ANŠE 5-BAN₂ A.ŠA₃ LU₂.BAD ID₂
+X660038.11	GAB.DI {m}-ia₂-PAP.MEŠ-ia₂ GAB.DI {m}-ha-za-qi-ia₂-a-u
+X660038.12	E₂ 2 ANŠE A.ŠA₃ KI.TA E₂ {m}-ig-nu-nu
+X660038.13	GAB.DI {m}-am-me-ia-di-iʾ
+X660038.14	E₂ ANŠE 5-BAN₂ A.ŠA₃ ID₂
+X660038.15	GAB.DI {m}-10-id-ri
+X660038.16	A {m}-kul-ba-ia₂-di-DINGIR {m}-10-ta-kal
+X660038.17	PAP 5 ANŠE A.ŠA₃ E₂-ši-qi
+X660038.18	u₂-piš-ma {m}-10-A-AŠ
+X660038.19	ina ŠA₃-bi 1 MA.NA KU₃.BABBAR
+X660038.20	ku-um sa-ar-tu₂ ša₂ kar-ru-u
+X660038.21	ša₂ {m}-10-mil-ki-APIN-eš A-šu₂
+X660038.22	ina TA ŠA₃-bi ad-ri
+X660038.24	ša {m}-10-A-AŠ e-pu-šu₂-u-ni
+X660038.25	A.ŠA₃ ta-al-pi-u-te
+X660038.26	a-na ga-mir-ti-šu₂
+X660038.28	za-rip laq-qe tu-ar
+X660038.29	de-e-nu da-ba-bu la₃-šu₂
+X660038.30	man-nu ša₂ ina ur-kiš u ma-te-ma
+X660038.31	i-zaq-qup-pa-a-ni i-GIL-u-ni
+X660038.32	lu-u {m}-ha-na-na lu-u A.MEŠ-šu₂
+X660038.33	lu-u A.MEŠ-A.MEŠ-šu₂ TA {m}-10-A-AŠ
+X660038.34	TA A.MEŠ-šu₂ TA A.MEŠ-A.MEŠ-šu₂ de-e-nu
+X660038.35	da-ba-bu ub-ta-u-ni
+X660038.36	10 MA.NA KU₃.BABBAR SUM-an
+X660038.38	IGI {m}-30-I LU₂.EN-URU
+X660038.39	IGI {m}-DI-man-SANGA-PAP LU₂.SANGA
+X660038.40	IGI {m}-sa-ku-u-a DUMU {m}-ha-za-lum
+X660038.41	IGI {m}-10-mil-ki-APIN-eš A {m}-me-na-se-e
+X660038.42	IGI {m}-da-di-la-rim A {m}-ah-zi-ia₂-a-u
+X660038.43	IGI {m}-am-ia-di-iʾ A {m}-sa-me-eʾ-ia₂-a-u
+X660038.44	IGI {m}-ma-sa-a-a DUMU {m}-hal-li-ṣi
+X660038.45	IGI {m}-{d}-PA-ma-lik DUMU {m}-ah-ia₂-ʾa
+X660038.46	IGI {m}-ar₂-ba-a-a LU₂.A-SIG₅
+X660038.47	IGI {m}-am-du-ku-ru
+X660038.49	A {m}-u₂-ha-bi-il₃
+X660038.50	IGI {m}-lib-lu-ṭu
+X660038.51	A {m}-{d}-PA-MAN-PAP
+X660038.53	IGI {m}-PAP-la-rim IGI {m}-man-ni-i
+X660038.54	IGI {m}-10-ra-pi-i-iʾ IGI {m}-man-nu-ka-PAP.MEŠ
+X660038.55	IGI {m}-IR₃-{d}-PA LU₂.A.BA
+X660038.57	ITU.APIN 2 MU.MEŠ
+X660038.58	{m}-{d}-PA-NIG₂.DU-PAP MAN URU.KA₂.DINGIR.KI
+X660038.59	IGI {m}-na-bu-u-tu₂
+
+# text X660039 (38 lines)
+X660039.2	NA₄.KIŠIB {m}-man-nu-ki-PAP.MEŠ
+X660039.3	NA₄.KIŠIB {m}-ba-he-e
+X660039.4	PAP 2 A {m}-sa-la-ni-i
+X660039.5	EN A.ŠA₃ SUM-a-nu
+X660039.9	E₂ 5-BAN₂ A.ŠA₃ E₂-ši-qi
+X660039.10	KA₂-URU GAB.DI {m}-PAP-AŠ
+X660039.11	A {m}-SU-PAP.MEŠ GAB.DI
+X660039.12	{m}-DI-man-NUMUN-AŠ E₂ 8-BAN₂
+X660039.13	KI.TA {m}-ku-pa-a-a
+X660039.14	GAB.DI {m}-a-u₂-ra-a
+X660039.15	GAB.DI {m}-10-a-mar
+X660039.16	E₂ 7-BAN₂ 4 qa KI.TA {m}-UTU-ši-GIN
+X660039.17	GAB.DI {m}-PAP-GIN-nu PAP 2 ANŠE 4 qa A.ŠA₃
+X660039.18	u₂-piš-ma {m}-ar-ri-i
+X660039.19	ina ŠA₃-bi 1/2 MA.NA KU₃.BABBAR
+X660039.21	TI-qe kas-pu
+X660039.22	gam-mur ta-din
+X660039.23	A.ŠA₃ za-rip
+X660039.25	laq-qe tu-ar
+X660039.26	de-e-nu da-ba-bu
+X660039.27	la₃-šu₂ man-nu ša₂ i-GIL-
+X660039.28	u-ni aš-šur {d}-UTU EN
+X660039.29	u {d}-PA ina ŠU.2-šu₂ lu-ba-u
+X660039.30	3 MA.NA KU₃.BABBAR SUM-an
+X660039.31	IGI {m}-SUHUŠ-KASKAL
+X660039.32	IGI {m}-a-u₂-ra-a
+X660039.33	IGI {m}-10-a-mar
+X660039.34	IGI {m}-{d}-DI-man-NUMUN-AŠ
+X660039.35	IGI {m}-i-di-i
+X660039.36	IGI {m}-gab-bi-i
+X660039.37	IGI {m}-{d}-PA-MU-AŠ
+X660039.38	IGI {m}-man-ni-i
+X660039.39	IGI {m}-{d}-DI-man-I
+X660039.40	IGI {m}-za-bu-du
+X660039.41	ITU.ZIZ₂ UD-5-KAM₂
+X660039.43	MU-2 {m}-{d}-PA-NIG₂.DU-PAP
+X660039.44	MAN URU.KA₂.DINGIR.KI
+X660039.46	LU₂.A.BA {m}-IR₃-{d}-PA
+
+# text X660040 (31 lines)
+X660040.2	NA₄.KIŠIB {m}-SUHUŠ-KASKAL
+X660040.3	A {m}-DINGIR-tu-u-paq
+X660040.4	EN A.ŠA₃.GA SUM-a-nu
+X660040.8	E₂ 1 ANŠE 5-BAN₂ A.ŠA₃
+X660040.9	E₂-ši-qi ina URU.ma-ag-da-lu
+X660040.10	GAB.DI ID₂
+X660040.11	GAB.DI A.ŠA₃ ša₂ KUR.NIM.MEŠ
+X660040.12	GAB.DI E₂ {m}-za-an-ga-ri-DU₃
+X660040.13	A.ŠA₃ re-eh-tu₂ ša₂ PAP.MEŠ-šu₂
+X660040.14	i-din-u₂-ni
+X660040.15	u₂-piš-ma {m}-10-A-AŠ
+X660040.16	ina ŠA₃-bi 16 1/2 GIN₂ KU₃.BABBAR
+X660040.17	TI-qe kas-pu ga-mur
+X660040.18	ta-din A.ŠA₃ za-rip
+X660040.20	laq-qe tu-ar
+X660040.21	de-e-nu da-ba-bu
+X660040.23	la₃-šu₂ man-nu ša₂ i-GIL-u-ni
+X660040.24	aš-šur {d}-UTU EN {d}-PA
+X660040.25	ina ŠU.2-šu₂ lu-ba-u
+X660040.26	5 MA.NA KU₃.BABBAR SUM-an
+X660040.27	ITU.ŠE 2 MU.MEŠ
+X660040.28	{m}-{d}-PA-NIG₂.DU-PAP MAN URU.KA₂.DINGIR
+X660040.30	IGI {m}-DI-man-SANGA-PAP
+X660040.31	IGI {m}-ha-an-ṣa-ru-ru
+X660040.32	IGI {m}-ia-PAP.MEŠ
+X660040.33	IGI {m}-gab-bi-i
+X660040.34	IGI {m}-i-di-i
+X660040.35	IGI {m}-I-{d}-15
+X660040.36	IGI {m}-man-ni-i
+X660040.37	IGI {m}-man-nu-ki-PAP.MEŠ
+X660040.38	IGI {m}-IR₃-{d}-PA A.BA
+
+# text X660041 (28 lines)
+X660041.2	NA₄.KIŠIB {m}-SUHUŠ-KASKAL
+X660041.3	NA₄.KIŠIB {m}-30-I
+X660041.4	NA₄.KIŠIB {m}-UTU-AŠ
+X660041.5	NA₄.KIŠIB {m}-sa-ka-ha-a
+X660041.6	EN A.ŠA₃ SUM-a-nu
+X660041.8	E₂ 1 ANŠE 5-BAN₂ A.ŠA₃
+X660041.9	ina ŠA₃-bi URU.ma-ag-da-lu
+X660041.10	GAB.DI A.ŠA₃ ša₂ E₂
+X660041.11	{m}-IM-id-ri
+X660041.12	GAB.DI A.ŠA₃ ša₂ KUR.NIM-a-a
+X660041.13	u₂-piš-ma {m}-ar-ri-i
+X660041.14	ina ŠA₃-bi 1/2 MA.NA KU₃.BABBAR
+X660041.15	TI-qe kas-pu gam-mur
+X660041.17	ta-din A.ŠA₃
+X660041.18	za-rip laq-qe
+X660041.20	man-nu ša₂ i-GIL-u-ni
+X660041.21	3 MA.NA KU₃.BABBAR SUM-an
+X660041.22	ITU.BARAG UD-10-KAM₂ MU-5
+X660041.23	{m}-PA-NIG₂.DU-PAP MAN URU.KA₂.DINGIR.KI
+X660041.25	IGI {m}-DI-man-SANGA-PAP
+X660041.26	IGI {m}-30-I A {m}-mu-ṣur-a-a
+X660041.27	IGI {m}-man-nu-la-e-min₂
+X660041.28	IGI {m}-man-ni-i
+X660041.29	IGI {m}-gab-bi-i
+X660041.30	IGI {m}-i-di-i
+X660041.31	IGI {m}-kab-di-i
+X660041.32	IGI {m}-IR₃-{d}-PA
+X660041.33	A.BA
+
+# text X660042 (24 lines)
+X660042.2	NA₄.KIŠIB {m}-DI-man-id-ri
+X660042.4	A MI₂.me-x-ʾ
+X660042.5	1 MA.NA KU₃.BABBAR
+X660042.6	ša {m}-DI-mu-MAN
+X660042.7	ina IGI {m}-DI-man-id-ri
+X660042.8	ku-um 1 MA.NA KU₃.BABBAR
+X660042.9	E₂-za-ta-ri
+X660042.10	ša₂-par-te-e {m}-DI-mu-MAN
+X660042.11	e-ra-aš₂ e-ṣi-di
+X660042.12	ina UD-mu KU₃.BABBAR
+X660042.17	{m}-DI-man-id-ri
+X660042.18	a-na {m}-DI-mu-MAN
+X660042.19	u₂-še-rab
+X660042.20	E₂-za-ta-ri u₂-še-ṣa
+X660042.21	IGI {m}-10-DINGIR-a-a LU₂.GIŠ.GIGIR
+X660042.22	IGI {m}-15-na-id
+X660042.23	IGI {m}-{d}-UTU-i
+X660042.24	IGI {m}-aš-šur-MU-GIN-in LU₂.SANGA
+X660042.25	IGI {m}-ma-du-ku
+X660042.26	IGI {m}-še-ra-PAP.MEŠ
+X660042.27	IGI {m}-ka-bar-u₂
+X660042.28	IGI {m}-IGI.LAL-MAN
+X660042.29	IGI {m}-man-nu-ki-arba-il₃
+X660042.31	ITU.DUL lim-me {m}-gab-ba-ri
+
+# text X660043 (27 lines)
+X660043.2	NA₄.KIŠIB {m}-{d}-PA-x x
+X660043.4	A {m}-x x x x
+X660043.5	EN ARAD SUM-a-ni
+X660043.6	{m}-x x-15
+X660043.7	u₂-piš-ma {m}-DI-mu-MAN
+X660043.8	ina ŠA₃-bi x MA.NA KU₃.BABBAR
+X660043.9	TA IGI {m}-{d}-PA-x x
+X660043.10	il-qe kas-pu gam-mur
+X660043.11	ta-din ARAD za-rip
+X660043.12	laq-qe tu-a-ru
+X660043.13	de-e-ni DUG₄.DUG₄
+X660043.14	la-a-šu man-nu
+X660043.15	ša ina ur-keš
+X660043.16	ina ma-te-me de-ni
+X660043.17	DUG₄.DUG₄ ub-ta-u-ni
+X660043.21	kas-pu a-na 3-šu₂-te
+X660043.22	a-na EN.MEŠ GUR-ra
+X660043.23	ina de-ni-šu₂ DUG₄.DUG₄
+X660043.24	la i-laq-qe
+X660043.25	IGI {m}-{d}-PA-MU-x
+X660043.26	IGI {m}-{d}-PA-A-MAN-PAP
+X660043.27	IGI {m}-x x x x
+X660043.29	IGI {m}-x x x-AŠ
+X660043.30	IGI {m}-x x x-a-ni
+X660043.31	IGI {m}-x x x x
+X660043.32	IGI {m}-x x x-AŠ
+X660043.33	ITU.x lim-me {m}-man-nu-ki-MAN
+
+# text X660044 (38 lines)
+X660044.2	NA₄.KIŠIB {m}-ub-da-aʾ
+X660044.6	DUMU {m}-u₂-ku-bi-iʾ
+X660044.7	EN GIŠ.SAR.ME ta-SUM-ni
+X660044.8	E₂ 2 ANŠE GIŠ.SAR.MEŠ
+X660044.9	za-ku-u₂-tu₂
+X660044.10	SUHUR {m}-PAP-tab-ši
+X660044.11	SUHUR {m}-x x x x
+X660044.12	SUHUR {m}-x x x x
+X660044.13	u₂-piš-ma {m}-DI-mu-MAN
+X660044.14	ina ŠA₃-bi x 1/2 MA.NA
+X660044.15	KU₃.BABBAR TA {m}-ub-da-aʾ
+X660044.16	il-qe kas-pi gam-mur
+X660044.17	ta-din GIŠ.SAR.MEŠ
+X660044.19	zar₄-pat laq-qe-at
+X660044.20	tu-a-ru de-ni
+X660044.22	DUG₄.DUG₄ la-a-šu₂
+X660044.23	man-nu ša ur-keš ina ma-te-ma
+X660044.24	de-ni DUG₄.DUG₄ TA {m}-DI-mu-MAN
+X660044.25	u₃ DUMU.MEŠ-šu₂ ub-ta-u-ni
+X660044.26	kas-pi 3.MEŠ a-na EN.MEŠ-šu₂
+X660044.27	GUR-ra ina de-ni-šu₂ DUG₄.DUG₄-ma
+X660044.28	la i-laq-qe
+X660044.30	IGI {m}-x x x x
+X660044.31	IGI {m}-KAM-eš-aš-šur LU₂.GIŠ.GIGIR
+X660044.32	IGI {m}-KALAG-a-ni
+X660044.33	IGI {m}-hi-ba-la-li LU₂.SAG
+X660044.34	IGI {m}-{d}-PA-PAP-AŠ
+X660044.35	A {m}-A-ia
+X660044.36	IGI {m}-AMAR-su-ru
+X660044.37	KUR.hi-in-da-a-a
+X660044.38	IGI {m}-man-nu-ki-arba-il₃
+X660044.39	IGI {m}-sa-u-lu
+X660044.41	IGI {m}-mar-duk
+X660044.42	IGI {m}-AŠ-PAP.MEŠ
+X660044.43	IGI {m}-PAP-SU
+X660044.45	IGI {m}-man-nu-A₂-la-DINGIR IGI {m}-DI-mu-PAP.ME
+X660044.46	IGI {m}-sa-ka-ni ITU.KIN lim-me
+X660044.47	{m}-DUG₃-IM-{d}-30 IGI {m}-hu-za-lum
+
+# text X660045 (22 lines)
+X660045.2	NA₄.KIŠIB {m}-{d}-PA-MAN-PAP A {m}-10-AD-PAP
+X660045.3	EN LU₂ SUM-ni
+X660045.7	{m}-DI-man-na-id ARAD-šu₂
+X660045.8	u₂-piš-ma {m}-DI-mu-MAN
+X660045.9	ina ŠA₃ 2 MA.NA KU₃.BABBAR TI
+X660045.10	kas-pu gam-mur ta-din LU₂
+X660045.11	za-rip la-qe tu-a-ru de-e-nu
+X660045.12	DUG₄.DUG₄ la-a-šu₂ man-nu ša GIL-u-ni
+X660045.13	lu {m}-{d}-PA-MAN-PAP lu DUMU.MEŠ-šu₂
+X660045.14	ša TA {m}-DI-mu-MAN
+X660045.15	TA DUMU.MEŠ-šu₂ de-ni DUG₄.DUG₄
+X660045.16	ub-ta-u-ni x MA.NA KU₃.BABBAR
+X660045.17	ina bur-ki {d}-x x GAR-an
+X660045.18	kas-pu 3.MEŠ ana EN.MEŠ-šu₂ GUR-ra
+X660045.23	IGI {m}-10-AD-u-a
+X660045.24	IGI {m}-man-nu-ki-arba-il₃
+X660045.25	IGI {m}-{d}-UTU-MU-AŠ
+X660045.26	IGI {m}-{d}-PA-GAR-rem₂
+X660045.27	IGI {m}-SUM-PAP.MEŠ
+X660045.28	IGI {m}-{d}-PA-KAR-ir
+X660045.29	ITU.ŠE lim-mu {m}-mil-ki-ra-me
+X660045.30	IGI {m}-{d}-UTU-PAP-AŠ A.BA
+
+# text X660046 (40 lines)
+X660046.2	NA₄.KIŠIB {m}-man-nu-ki-{d}-DI-man
+X660046.3	NA₄.KIŠIB {m}-{d}-U.GUR-TI
+X660046.5	EN GEME₂ SUM-ni
+X660046.6	MI₂.SUHUŠ-15 GEME₂-šu₂
+X660046.7	ša {m}-man-nu-ki-{d}-DI-man
+X660046.8	ša {m}-{d}-U.GUR-TI
+X660046.9	u₂-piš-ma {m}-DI-mu-MAN
+X660046.10	ina ŠA₃ 1/2 MA.NA KU₃.BABBAR
+X660046.11	TA IGI {m}-man-nu-ki-{d}-DI-man
+X660046.12	TA IGI {m}-{d}-U.GUR-TI TI
+X660046.13	kas-pi gam-mur ta-din
+X660046.14	GEME₂ za-rip la-qe-u
+X660046.15	tu₂ a-ru de-ni DUG₄.DUG₄ la-a-šu₂
+X660046.16	man-nu ša GIL-u-ni
+X660046.17	1 MA.NA KU₃.GI ina bur-ki DI-man
+X660046.19	i-ša-kan
+X660046.22	aš-šur {d}-UTU EN DI-man
+X660046.23	NUMUN.MEŠ MU.MEŠ TA KUR.MEŠ
+X660046.24	lu-hal-iq
+X660046.25	kas-pu 3.MEŠ a-na EN.MEŠ-šu₂ GUR
+X660046.26	ina de-ni-šu₂ DUG₄.DUG₄-ma
+X660046.27	la i-laq-qe
+X660046.29	IGI {m}-aš-šur-MU-GIN-in
+X660046.30	IGI {m}-man-nu-ki-arba-il₃
+X660046.31	A {m}-a-ši-ra-aʾ
+X660046.32	IGI {m}-DI-mu-LUGAL LU₂.GAL-x x
+X660046.33	IGI {m}-x-lu-x x
+X660046.34	IGI {m}-x x x-MAN
+X660046.35	A {m}-ba-ri-ki
+X660046.36	IGI {m}-ša₂-ši-in LU₂.qur-ZAG
+X660046.37	IGI {m}-{d}-MAŠ.MAŠ-MAN-PAP
+X660046.38	A {m}-DI-man-PAP-AŠ LU₂.SANGA
+X660046.39	IGI {m}-10-DINGIR-a-a
+X660046.40	A {m}-DUG₃.GA-PAP
+X660046.41	IGI {m}-ha-na-sa-a-nu
+X660046.42	A {m}-EN-KALAG-an
+X660046.44	IGI {m}-a-du-A₂
+X660046.45	A {m}-{d}-PA-PAP-AŠ
+X660046.47	ITU.ŠU UD-mu-27-KAM lim-mu {m}-EN-KASKAL-KUR-u-a
+X660046.48	IGI {m}-DI-man-PAP-AŠ LU₂.A.BA
+
+# text X660047 (25 lines)
+X660047.2	NA₄.KIŠIB {m}-tab-bal-a-a
+X660047.4	MI₂.x x x DUMU.MI₂
+X660047.5	GEME₂.MEŠ ša {m}-tab-bal-a-a LU₂.SIMUG-AN.BAR
+X660047.6	u₂-piš-ma {m}-DI-mu-MAN
+X660047.7	ina ŠA₃ x MA.NA/GIN₂ KU₃.BABBAR TI
+X660047.8	kas-pu gam-mur
+X660047.9	ta-din MI₂.MEŠ zar-pu
+X660047.10	laq-qe-u tu₂-a-ru de-ni
+X660047.11	DUG₄.DUG₄ la-aš₂-šu₂
+X660047.12	man-nu ša ip-pa-rak-u-ni
+X660047.13	kas-pi 3.MEŠ-a-te a-na
+X660047.15	EN.MEŠ-šu₂ GUR-ra
+X660047.16	ina de-ni-šu₂ DUG₄.DUG₄
+X660047.18	la i-laq-qe
+X660047.20	IGI {m}-ba-lu-ku
+X660047.21	IGI {m}-UTU-i
+X660047.22	IGI {m}-a-ta-na-hu-DINGIR
+X660047.23	URU.te-man-a-a
+X660047.24	IGI {m}-la-bu-du
+X660047.25	A {m}-na-ni-i
+X660047.26	URU.BAD₃-x x x x
+X660047.27	IGI {m}-man-nu-A₂-la-DINGIR
+X660047.28	ITU.x lim-me
+X660047.29	{m}-EN-KASKAL-KUR-u-a
+X660047.31	1 MA.NA URUDU.HI.A ša NA₄.KIŠIB-šu₂
+
+# text X660048 (32 lines)
+X660048.2	NA₄.KIŠIB {m}-{d}-IM-PAP-AŠ
+X660048.3	A {m}-u-za-bu-ru-un-du
+X660048.4	EN ARAD SUM-an
+X660048.8	{m}-DUG₃.GA-PAP.MEŠ ARAD-šu₂ u₂-piš-ma
+X660048.9	{m}-DI-mu-LUGAL A {m}-{d}-AMAR.UTU-LUGAL-PAP
+X660048.10	ina ŠA₃-bi 1/2 MA.NA KU₃.BABBAR ša URU.gar-ga-mes
+X660048.11	il-qe₂ kas-pi gam-mur ta-din
+X660048.12	ARAD šu-a-tu₂ za-rip la-qe₂
+X660048.13	tu-a-ru de-ni DUG₄.DUG₄
+X660048.14	la-aš₂-šu₂ man-nu ša ina ur-keš
+X660048.15	ina ma-te-ma i-za-qu-pa-an-ni
+X660048.16	ša de-ni DUG₄.DUG₄ TA
+X660048.17	{m}-DI-mu-LUGAL u₃ DUMU.MEŠ-šu₂
+X660048.18	u₃ DUMU-DUMU.MEŠ-šu₂
+X660048.20	ub-ta-ʾu-u₂-ni
+X660048.21	10 MA.NA KU₃.BABBAR 2 MA.NA
+X660048.22	KU₃.GI a-na {d}-IM
+X660048.24	i-dan kas-pi a-na
+X660048.25	10.MEŠ-te a-na EN.MEŠ-šu₂
+X660048.26	u₂-ta-ra ina de-ni-šu₂
+X660048.27	DUG₄.DUG₄-ma la i-laq-qe₂
+X660048.29	IGI {m}-re-eš-u-a-a A {m}-EN-PAP.MEŠ
+X660048.30	IGI {m}-10-še-zib A {m}-ab-di-10
+X660048.31	IGI {m}-AMAR-EN-PAP A {m}-tukul-tu₂-LUGAL
+X660048.32	IGI {m}-ha-am-DINGIR A {m}-AMAR-I
+X660048.33	LU₂.qur-ZAG ša NINA.KI
+X660048.34	IGI {m}-ha-za-la A {m}-bi-ru-qu
+X660048.35	IGI {m}-AŠ-PAP.MEŠ A {m}-man-nu-ki-arba-il₃
+X660048.36	IGI {m}-10-ta-qan LU₂.A-SIG
+X660048.37	ša DUMU-LUGAL
+X660048.38	IGI {m}-AMAR-ta-bi A {m}-{d}-MAŠ-PAP
+X660048.39	ITU.ZIZ₂ lim-me {m}-PAP-DINGIR-a-a
+
+# text X660049 (37 lines)
+X660049.2	NA₄.KIŠIB {m}-ia-da-di
+X660049.3	NA₄.KIŠIB {m}-PAP.MEŠ-le-i
+X660049.4	DUMU {m}-{d}-A.10-ṭu-ri-i
+X660049.5	URU.E₂-bi-ni-ni
+X660049.6	EN A.ŠA₃.GA SUM-nu
+X660049.8	E₂ x ANŠE A.ŠA₃.GA e-ṣa-a-du
+X660049.9	gab-di URU.2-ša₂-zi-ba-a
+X660049.10	URU.E₂-bi-ni-ni
+X660049.11	{m}-in-ni-DINGIR
+X660049.12	{m}-da-da-a-ni
+X660049.13	URU.E₂-sa-i-li
+X660049.14	u₂-piš-ma {m}-DI-mu-LUGAL
+X660049.15	DUMU {m}-{d}-ŠU₂-MAN-PAP ina ŠA₃-bi 10 GIN₂ KU₃.BABBAR
+X660049.16	TA IGI {m}-PAP-le-i
+X660049.18	TA IGI {m}-ia-da-di
+X660049.19	il-qe kas-pi
+X660049.21	gam-mur ta-din-ni
+X660049.22	A.ŠA₃.GA zar₄-pat la-qe
+X660049.23	tu-a-ru de-ni DUG₄.DUG₄
+X660049.24	la-aš₂-šu₂ man-nu ša₂ ina ur-keš
+X660049.25	ina ma-te-ma lu-u LU₂-e an-nu-u-tu₂
+X660049.26	lu-u DUMU-šu₂-nu de-ni DUG₄.DUG₄
+X660049.27	TA {m}-DI-mu-MAN u₃ DUMU-šu₂
+X660049.28	ub-ta-ʾu-u-nu-ni 1 MA.NA KU₃.GI
+X660049.29	ana₂ {d}-x SUM-an kas-pi 10.MEŠ a-na EN GUR-ra
+X660049.31	IGI {m}-x x x x A {m}-di-na-aʾ
+X660049.32	IGI {m}-x x x x
+X660049.33	IGI {m}-x x x-a
+X660049.34	IGI {m}-gab-si-i
+X660049.35	IGI {m}-AD-SUM A {m}-IGI.LAL-x x
+X660049.36	IGI {m}-AŠ-PAP A {m}-ha-za-li
+X660049.37	IGI {m}-AD-GIN
+X660049.38	ITU.APIN UD-30-KAM
+X660049.40	lim-me {m}-ša₂-maš-KALAG-in-ni
+X660049.42	šum-ma i-si-ri i-li-di-iš me-me-ni
+X660049.43	ina UGU A.ŠA₃.GA i-tar x MA.NA KU₃.BABBAR SUM-ni A.ŠA₃.GA
+X660049.44	{m}-NUMUN-DINGIR la kar mu IGI {m}-SIG₅-INIM-LUGAL
+
+# text X660050 (31 lines)
+X660050.2	NA₄.KIŠIB {m}-A.10-I
+X660050.4	DUMU {m}-x x x x
+X660050.5	EN ARAD-šu₂ SUM-a-ni
+X660050.6	{m}-AD-NIGIN-er ARAD-šu₂
+X660050.7	u₂-piš-ma {m}-DI-mu-MAN
+X660050.8	ina ŠA₃-bi 1 MA.NA KU₃.BABBAR TA IGI
+X660050.9	{m}-A.10-I il-qe
+X660050.10	kas-pu gam-mur ta-din
+X660050.11	ARAD šu₂-a-tu₂ za-rip la-qe
+X660050.12	tu-a-ru de-e-nu
+X660050.13	DUG₄.DUG₄ la-aš₂-šu₂
+X660050.14	man-nu ša ina ur-keš ina ma-te-me
+X660050.15	de-nu DUG₄.DUG₄ TA {m}-DI-mu-MAN
+X660050.16	u₃ DUMU.MEŠ DUMU-DUMU.MEŠ
+X660050.17	ub-ta-u-ni lu-u {m}-A.10-I
+X660050.18	lu-u DUMU.MEŠ DUMU-DUMU.MEŠ
+X660050.22	kas-pu ana 3.MEŠ ana EN.MEŠ-šu₂
+X660050.23	GUR-ra ina de-ni-šu₂
+X660050.24	DUG₄.DUG₄-ma la TI
+X660050.25	IGI {m}-{d}-PA-A-MAN-PAP
+X660050.26	IGI {m}-{d}-DI-man-AD-PAP
+X660050.27	IGI {m}-{d}-x x x
+X660050.28	IGI {m}-{d}-ŠU₂-x x
+X660050.29	IGI {m}-10-ra-hi-i
+X660050.30	IGI {m}-{d}-PA-PAP-AŠ
+X660050.31	IGI {m}-DINGIR-PAP-PAP
+X660050.32	IGI {m}-sa-na-a
+X660050.33	IGI {m}-{d}-UTU-PAP-PAP
+X660050.34	A {m}-{d}-UTU-MU-AŠ
+X660050.35	ITU.ZIZ₂ lim-mu
+X660050.37	{m}-{d}-UTU-KALAG-a-ni
+
+# text X660051 (17 lines)
+X660051.2	NA₄.KIŠIB {m}-{d}-x x x
+X660051.3	NA₄.KIŠIB {m}-{d}-x x x
+X660051.4	DUMU {m}-ha-ma-x x
+X660051.5	TA ŠA₃ URU.x x x
+X660051.6	EN ARAD ta-da-ni
+X660051.10	{m}-x x x x ARAD-šu₂
+X660051.15	ARAD za-rip laq-qe
+X660051.16	tu-a-ru de-nu DUG₄.DUG₄
+X660051.17	la-a-šu₂ man-nu ša₂ GIL-u-ni
+X660051.18	kas-pi 3-a-te a-na EN.MEŠ
+X660051.19	u₂-ta-ra ina de-ni-šu₂
+X660051.20	DUG₄.DUG₄-ma la i-laq-qe₂
+X660051.22	IGI {m}-AŠ-PAP.MEŠ DUMU {m}-man-nu-ki-URU.arba-il₃
+X660051.23	IGI {m}-DI-man-AD-PAP
+X660051.24	IGI {m}-{d}-PA-u-a
+X660051.25	IGI {m}-x x x x x x
+X660051.28	ITU.x lim-mu {m}-{d}-UTU-KALAG-a-ni LU₂.GAR KA₂.DINGIR.RA.KI
+
+# text X660052 (13 lines)
+X660052.2	NA₄.KIŠIB {m}-{d}-DI-man-da-ri
+X660052.3	DUMU {m}-{d}-MAŠ-PAP-AŠ
+X660052.5	EN GIŠ.SAR ta-da-an
+X660052.6	E₂ 3-BAN₂ GIŠ.SAR ša-qu-tu₂
+X660052.11	IGI {m}-x x x x
+X660052.12	IGI {m}-SUHUŠ-URU.arba-il₃
+X660052.13	IGI {m}-hi-la-qu
+X660052.14	IGI {m}-{d}-U.U-ana-SU
+X660052.15	IGI {m}-AŠ-PAP.ME
+X660052.16	IGI {m}-{d}-MAŠ-rem₂-ni
+X660052.17	IGI {m}-{d}-PA-u-a
+X660052.18	ITU.AB lim-me
+X660052.19	{m}-{d}-PA-MAN-PAP LU₂.GAL-SAG
+
+# text X660053 (25 lines)
+X660053.2	NA₄.KIŠIB {m}-{d}-U.U-LAL-iṣ
+X660053.3	NA₄.KIŠIB {m}-ni-ni-i
+X660053.7	NA₄.KIŠIB {m}-PAP-{d}-DI-man-nu
+X660053.8	A {m}-{d}-UTU-de-ni-IGI.LAL
+X660053.9	EN UN.ME SUM-an
+X660053.10	MI₂.za-ra-x x {m}-x x x
+X660053.11	ARAD-šu₂ u₂-piš-ma {m}-DI-mu-MAN
+X660053.12	ina ŠA₃-bi 1 MA.NA KU₃.BABBAR
+X660053.13	TA IGI-šu₂ il-qe kas-pu gam-mur ta-din
+X660053.14	UN.MEŠ zar₄-pat laq-qe man-nu ša
+X660053.15	de-ni DUG₄.DUG₄ TA {m}-DI-mu-MAN
+X660053.16	u₃ DUMU.MEŠ ub-ta-ʾu-u-nu
+X660053.17	kas-pi ana 3 a-na EN.MEŠ-šu₂ GUR-ra
+X660053.18	ina de-ni-šu₂ i-da-bu-ub-ma
+X660053.19	la i-laq-qe
+X660053.21	IGI {m}-GIR₃.2-MAN
+X660053.23	IGI {m}-sin-qi₂-{d}-U.U
+X660053.24	IGI {m}-{d}-15-na-din
+X660053.25	IGI {m}-AŠ-PAP.MEŠ
+X660053.26	IGI {m}-EN-NUMUN-AŠ
+X660053.27	IGI {m}-PAP-{d}-x x
+X660053.28	IGI {m}-u-si-bi-i
+X660053.29	IGI {m}-DI-man-PAP
+X660053.30	ITU.ŠE lim-me {m}-{d}-PA-MAN-PAP
+X660053.31	LU₂.GAL-SAG
+
+# text X660054 (31 lines)
+X660054.2	NA₄.KIŠIB {m}-{d}-MAŠ.MAŠ-MAN-PAP
+X660054.4	DUMU {m}-{d}-UTU-PAP-PAP EN UN.MEŠ SUM-an
+X660054.5	MI₂.GEME₂-{d}-DI-man GEME₂ DUMU.MI₂-šu₂
+X660054.6	ina UGU zi-zi PAP 2 GEME₂-šu₂ ša
+X660054.7	{m}-{d}-MAŠ.MAŠ-MAN-PAP u₂-piš-ma
+X660054.8	{m}-DI-mu-MAN ina ŠA₃-bi 1/2 MA.NA KU₃.BABBAR
+X660054.9	TA IGI {m}-{d}-MAŠ.MAŠ-MAN-PAP TI-qe₂
+X660054.10	kas-pu gam-mur ta-din GEME₂-šu₂
+X660054.11	za-rip laq-qe tu-a-ru
+X660054.12	de-e-ni DUG₄.DUG₄ la-aš₂-šu₂
+X660054.13	man-nu ša ina ur-keš ina ma-ti-ma
+X660054.14	lu-u {m}-{d}-MAŠ.MAŠ-MAN-PAP lu-u
+X660054.15	DUMU.MEŠ TA {m}-DI-mu-MAN TA
+X660054.16	DUMU.MEŠ DUMU-DUMU.MEŠ de-e-ni
+X660054.17	DUG₄.DUG₄ ub-ta-u-ni GIL-u-ni 10 MA.NA KU₃.BABBAR
+X660054.18	1 MA.NA KU₃.GI ina bur-ki ša
+X660054.19	DI-man i-šak-kan kas-pu
+X660054.20	a-na 3-te a-na EN.MEŠ
+X660054.22	GUR-ra ina de-ni-šu₂
+X660054.24	DUG₄.DUG₄ NU TI-qe₂
+X660054.26	IGI {m}-{d}-PA-A-MAN-PAP
+X660054.27	IGI {m}-{d}-NUSKU-MAN-PAP
+X660054.28	IGI {m}-DI-man-AD-PAP
+X660054.29	IGI {m}-EN-TUKUL-KUR-u-a
+X660054.30	IGI {m}-AŠ-a-a
+X660054.31	IGI {m}-{d}-PA-MAN-PAP
+X660054.32	IGI {m}-{d}-MAŠ-x x.MEŠ
+X660054.33	LU₂.A.BA ITU.ZIZ₂
+X660054.34	IGI {m}-AŠ-x x
+X660054.35	UD-16-KAM₂ ITU.x lim-me
+X660054.36	{m}-aš-šur-gar-DIŠ.U
+
