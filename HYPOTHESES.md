@@ -1,4 +1,4 @@
-# Hypothesis log — cuneiform-workbench
+# Hypothesis log — akkadian-workbench
 
 Same discipline as the Etruscan repo: every entry states a claim, a prediction that could fail, the test, the number,
 and a verdict. "Model" below means the language model running this workbench, translating from transliteration with no
@@ -8,42 +8,21 @@ its pretraining data; that caveat applies to every "model" number here and is re
 Metrics: `cw/metrics.py` — corpus BLEU-4 with sacreBLEU's 13a tokeniser (case-sensitive) and chrF2. The implementation is
 validated in H4: it reproduces the published fairseq BLEU of Gutherz et al. 2023 to the second decimal from their own log.
 
----
-
-## H1 — Most of the untranslated Ur III corpus is a lookup problem
-
-**Claim.** Ur III administrative lines are so formulaic that a large share of the 70,907 untranslated texts in the
-MTAAC/CDLI Ur III corpus are, line by line, identical (after numeral collapse and personal-name masking) to lines that
-already carry a CDLI translation.
-
-**Prediction.** If true, ≥ 50 % of untranslated lines have a translated twin; if the corpus were not formulaic, < 10 %.
-
-**Test.** `scripts/h01_translation_memory_coverage.py`. Memory = all `#tr.en:` lines of the 1,917 translated texts
-(placeholder translations `xxx` / `...` excluded — 2,567 such lines, found in H2). Numerals → `NUM`; tokens with
-frequency < 20 in the translated lines → `PN` (307 common types kept).
-
-**Result.** 1,033,936 untranslated lines.
-- exact line match after numeral collapse: **495,231 (47.9 %)**
-- + rare tokens masked as PN: **793,570 (76.8 %)**
-- untranslated texts with every line covered: **20,792 / 70,907 (29.3 %)**; ≥ 80 % of lines covered: 34.3 %.
-- A third level (template of token classes) was identical to level 2 and is reported only for completeness.
-- Commonest uncovered shapes are themselves formulaic (`NUM gesz NUM`, `NUM tug2 PN NUM -kam us2`, `NUM i3 PN`, `PN lu2 kas4`).
-
-**Verdict: SUPPORTED.** Three quarters of the backlog is retrievable from the 2.6 % that is translated; the hard residue
-is ~240 k lines, dominated by a few hundred recurring templates.
+Numbering: this log was split out of the two-language `cuneiform-workbench` and the hypothesis numbers were kept. H2 (its
+Akkadian lines), H3, H4, H8 and H9 are here; H1, H5, H6, H7 and the Sumerian lines of H2 are in the sibling repository
+`sumerian-workbench`.
 
 ---
 
-## H2 — A general language model reads Akkadian and Sumerian lines about as well as the best published system
+## H2 — A general language model reads Akkadian lines about as well as the best published system
 
 **Claim.** Blind model translation of held-out lines is competitive with (a) a translation-memory copy baseline and
 (b) the published neural system of Gutherz et al. 2023 (Akkadian).
 
 **Design.** `scripts/h02_translate_eval.py prepare` draws 40 Akkadian test lines (Akkademia test split; 12–60 tokens,
-≤ 2 lacunae, reference ≥ 8 words; seed 11) and 40 Sumerian Ur III lines from translated CDLI texts (2–12 tokens; memory
-= all other translated texts). The model's translations are in `results/h02_model_{akk,sux}.txt`, written before the
-references were seen. Six Sumerian rows whose reference turned out to be the CDLI placeholder `xxx` were replaced by
-fresh lines (`repair`), also translated blind; the replaced rows are listed in `results/h02_sample.json`.
+≤ 2 lacunae, reference ≥ 8 words; seed 11). The model's translations are in `results/h02_model_akk.txt`, written before the
+references were seen. H2 was run on two languages at once; the 40 Sumerian Ur III lines of the same run are in the sibling
+repository `sumerian-workbench`.
 
 **Result** (`results/h02_translate_eval.json`, `results/h02_akk_three_systems.json`):
 
@@ -52,11 +31,6 @@ fresh lines (`repair`), also translated blind; the replaced rows are listed in `
 | Akkadian, all 40 lines, BLEU / chrF | 50.1 / 60.4 | 49.9 / 58.8 | 42.7 / 62.3 |
 | Akkadian, 18 lines with a ≥ 0.5-Jaccard twin in training | 82.1 / 87.7 | 68.3 / 75.0 | 52.3 / 71.4 |
 | Akkadian, 22 lines without one | 16.1 / 28.1 | 29.6 / 40.6 | **30.5 / 52.6** |
-| Sumerian, 40 lines, BLEU / chrF | 36.4 / 49.3 | — | 31.1 / 55.1 |
-
-Sumerian "errors" are mostly convention (`strong king` vs `mighty king`, `does` vs `female deer`, `supervisor` vs
-`overseer`); real misreadings were the personal name *Ninkununa* read as an epithet, *Urkeš* and *Mukiš* not recognised
-as toponyms, and *e2-gal* rendered "palace" where the editor wrote "temple".
 
 **Verdict: SUPPORTED on novel lines, NOT on duplicated ones.** Where the test line has a near-twin in training, copying
 wins and the trained NMT is second; where it does not, the blind model matches the NMT on BLEU and beats it by 12 chrF.
@@ -108,92 +82,6 @@ under each metric and under word-level 13a BLEU / chrF against the raw reference
 5.1 BLEU; under the baseline's metric the NMT leads by 3.5, not 13.96. The paper's text does not document the mismatch
 (checked 2026-10-15 against the published article); this is a correction, not an accusation — the code that produced both
 numbers is public and the recomputation is in this repo.
-
----
-
-## H5 — The CDLI Sumerian benchmark: retrieval is weak at sentence level, blind reading is strong
-
-**Claim.** The sentence-level Sumerian benchmark of Punia et al. 2021 (UrIIICompSents: whole tablets as one sentence) is
-less duplicated than line-level data, so a copy baseline should NOT reach the published 33–44 BLEU there, while the
-blind model should.
-
-**Test.** `scripts/h05_sumerian_cdli_benchmark.py` on the repository's own splits (`data/sumerian/cdli_nmt_splits/`).
-Part B: 25 UrIIICompSents test sentences (8–40 tokens, undamaged, seed 5) translated blind
-(`results/h05_model_sux_sentences.txt`) and scored with the dataset's own cleaned-English conventions.
-
-**Result.**
-- copy-nearest-neighbour on UrIIICompSents test: **BLEU 21.0 / chrF 44.4** (published supervised 33.45, best 44.14 —
-  metric variant not stated in the paper); on allCompSents test 39.0 / 50.4 (published AllComp 42.23).
-- Benchmark hygiene: **15.7 %** of UrIIICompSents *test* references and **22.6 %** of UrIIILineByLine test references are
-  empty or `xxx`; the `evaluate` set (812 sentences) has none, which suggests it is what the paper scored. The prediction
-  CSVs in the repository's `Results/` folder give corpus BLEU 21–85 on `evaluate` and could not be matched to the table.
-- 25-sentence blind sample: copy **20.0 / 41.7**, model **47.2 / 68.5**; on the 22 sentences with a real reference,
-  copy 20.1 / 42.9, model **54.4 / 71.6**. Per-sentence output is in the script's print-out; the misses are a line with
-  an unidentified commodity (*gir*), a damaged line, and sentences whose reference itself is empty.
-
-**Verdict: SUPPORTED, with the sample caveat** (n = 22, filtered to undamaged sentences of 8–40 tokens, no published
-system output available on the same sentences, pretraining exposure to CDLI translations not excludable).
-
----
-
-## H6 — The translated 2.6 % can be turned into templates that translate the rest correctly
-
-**Claim.** A translated line is a fill-in template: put back the numbers (and, for the same shape, the names) and it
-translates its untranslated twins. If the templates are right, re-translating the *translated* texts from templates
-learned on *other* translated texts reproduces CDLI's own translations.
-
-**Test.** `cw/numerals.py` (ATF numerals → the integers/fractions CDLI writes; 13 conventions checked against CDLI
-lines), `cw/names.py` (CDLI-style name rendering + a simplifier for matching), `cw/namecls.py` (is a rare token a name
-or a word? alignment evidence first, then a char-n-gram naive Bayes, 5-fold accuracy 77 % on 4,898 labelled tokens
-— the labels themselves are ~10 % noisy), `cw/tm.py` (template memory: L0 verbatim, L1 numbers substituted, L2 numbers
-and names substituted; sub-line chunk templates mined from multi-item lines whose English splits into the same number
-of numbered chunks). `scripts/h06_lookup_translate.py validate`: 5-fold by text — templates, name dictionary and
-classifier built from 4/5 of the 1,917 translated texts, applied to the other fifth, compared with CDLI's translation
-(exact after stripping case, punctuation and diacritics; chrF).
-
-**Result** (21,176 held-out lines):
-
-| level | share of lines | exact | chrF |
-|---|---|---|---|
-| L0 verbatim copy | 45.3 % | 68.5 % | 80.3 |
-| L1 numbers substituted | 7.8 % | 36.4 % | 68.0 |
-| L2 numbers + names substituted | 11.9 % | 34.0 % | 58.2 |
-| no whole-line template | 35.1 % | — | — |
-
-L0's 68.5 % is the ceiling set by translator variation ("received;" / "did receive;" / "receive;"), so L1 at 36 %
-exact / 68 chrF is template fidelity, not error; the mismatches printed by the script are overwhelmingly wording
-("its silver equivalent" vs "its silver", "supervisor" vs "foreman"). L2 is worse where the name rendering differs
-("Nūr-Adda" vs "Nur-Iškur") and where a rare word was masked as a name. Support ≥ 3 raises L2 exact from 19 % to 39 %.
-
-**Verdict: SUPPORTED for L0/L1, PARTLY for L2.** The first version masked every rare token (H1's definition) and got L2
-exact 22 % / chrF 44; restricting masking to tokens classified as names brought it to 34 % / 58 at the cost of coverage.
-
----
-
-## H7 — The residue can be read compositionally, and the whole backlog gets a tiered draft
-
-**Claim.** Lines with no whole-line twin are concatenations of short formulae that *do* have twins (or a glossary
-entry), so a shortest-path segmentation over memory keys, a hand-written glossary and name/numeral rendering produces
-a usable draft; and the two layers together give every untranslated line a translation with a provenance tier.
-
-**Test.** `cw/compose.py` + `data/glossary/*.tsv` (1,550 entries written by the model: 1,200 words, 230 spans with
-{N}/{P} slots, 110 tokens forced to be names, 220 marked uncertain); `scripts/h07_translate_residue.py`.
-
-**Result.**
-- Held-out validation of the composed layer (the 7,429 lines of H6 with no whole-line template): chrF 41.6; numbers
-  all reproduced in 93.9 % of lines; numbers reproduced AND ≥ 50 % of the reference's content words present in 53.0 %;
-  33 % of these held-out lines still contain a token outside memory and glossary (the translated texts include royal
-  and literary lines the administrative glossary does not cover).
-- Full corpus (`results/ur3_draft_translations.tsv.gz`, 1,033,936 rows): L0 37.4 %, L1 8.5 %, L2 15.4 %, composed
-  38.6 %, untranslatable 34 lines. Composed lines with a token left in transliteration: 18.4 %. Confidence tiers:
-  **A 41.5 %** (verbatim, or template with support ≥ 3 and agreement ≥ 0.5), **B 50.5 %**, **C 8.1 %** (contains an
-  uncertain gloss or an unknown token).
-- `results/h07_check_sample.tsv`: 400 rows (100 A / 150 B / 150 C) with empty `checker_verdict` / `checker_note`
-  columns for a human check; the span-kind string says where each piece came from.
-
-**Verdict: SUPPORTED as a draft, UNPROVEN as a translation.** The numbers are reliable (94 %), the formulae are
-reliable where the memory has them, the glossary is the model's own and is flagged where unsure; nobody has checked
-the output against the tablets, and the tier-C lines say so themselves.
 
 ---
 
@@ -269,10 +157,5 @@ workspace on 2026-11-09 and redone; finished batches are now copied to persisten
 
 ## Open / next
 
-- H6: n-gram fragment restoration on Akkadian (Fetaya et al. 2020 comparison) — not started.
-- Human check of `results/h07_check_sample.tsv` (an Assyriologist, or the CDLI translations as they grow); the verdict
-  column feeds back into the glossary and the tier thresholds.
-- Year names: the ~14 k residue lines beginning `mu` are formulae from a closed list of ~150 Ur III year names; a
-  canonical table (CDLI year-name list) would move most of them from tier B/C to A.
-- H2/H5 without the pretraining caveat would need texts published after the model's cutoff (new CDLI additions,
-  as for the Etruscan watch task).
+- N-gram fragment restoration on Akkadian (Fetaya et al. 2020 comparison) — not started.
+- H2 without the pretraining caveat would need texts published after the model's cutoff.
