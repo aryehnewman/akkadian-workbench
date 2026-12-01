@@ -46,16 +46,32 @@ scripts/h08_blind_akkadian_200.py            H8  200 novel Akkadian lines, genre
 scripts/h09_assemble_atae.py                 H9  validate + assemble the ATAE draft, judge-free checks, check sample
 data/akkadian/atae_batches/                  the 21,592 untranslated ATAE lines in 43 batches + translator instructions
 results/         JSON outputs, the sampled source lines, the model's blind translations, the published NMT test output
-data/akkadian/   Akkademia parallel corpus (train/valid/test .tr/.en), published fairseq log and TM output (MIT)
+data/akkadian/   Akkademia parallel corpus (train/valid/test .tr/.en), published fairseq log and TM output (CC BY-SA 3.0)
 HYPOTHESES.md    the log: claim, prediction, test, numbers, verdict for H2-H4, H8 and H9
 ```
 
 ## Data provenance and licences
 
-- **Akkadian**: `gaigutherz/Akkademia` (MIT; Gutherz, Gordin, Sáenz, Levy, Berant 2023, *PNAS Nexus* 2(5) pgad096):
+- **Akkadian**: `gaigutherz/Akkademia` (Gutherz, Gordin, Sáenz, Levy, Berant 2023, *PNAS Nexus* 2(5) pgad096):
   `NMT_input/{train,valid,test}.{tr,en}` (50,478 / 2,812 / 2,870 line pairs, ORACC royal inscriptions + SAAo letters),
   `best_run_test_data_translated.txt` (fairseq generate log with every test hypothesis), and
-  `NMT_input/tokenization/{test.en,t2e_translation_memory.en}`. Underlying texts are ORACC (CC BY-SA 3.0).
+  `NMT_input/tokenization/{test.en,t2e_translation_memory.en}`.
+- **ATAE backlog (H9)**: `NMT_input/for_translation.tr` from the same repository (the 21,592 untranslated lines of ORACC's
+  *Archival Texts of the Assyrian Empire*), and the published model's output on those lines, extracted from the
+  repository's fairseq log `atae_translated_detokenized.txt`. Based on data prepared by the LMU-Munich- and
+  Humboldt-Foundation-funded ATAE Project.
+- **Licence of the data: CC BY-SA 3.0.** The underlying texts are ORACC editions released under CC BY-SA 3.0, and
+  Akkademia's README releases its code and datasets under the same licence (its `LICENSE` file, kept here as
+  `data/akkadian/LICENSE_akkademia`, is an MIT text). The files copied from Akkademia are unchanged;
+  `atae_nmt_output.txt` and `atae_batches/` are derived from its files. `LICENSE-DATA.md` has the file-by-file list
+  and the attribution.
+
+## Licence
+
+- Code (`cw/`, `scripts/`, `run_all.sh`): MIT, see `LICENSE`.
+- Everything else (`data/`, `results/`, and the text of this README and of `HYPOTHESES.md`): CC BY-SA 3.0, see
+  `LICENSE-DATA.md`. The model's translations in `results/` are adaptations of the ORACC texts, so they carry the
+  same licence.
 
 ## Run
 
